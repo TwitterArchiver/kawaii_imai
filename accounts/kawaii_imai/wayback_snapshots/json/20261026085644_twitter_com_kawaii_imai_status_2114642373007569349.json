@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2113139092993274313",
+    "created_at": "2026-10-26T08:56:44.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:56:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114642373007569349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2102797599933923328",
+          "start": 0,
+          "username": "oTvTor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114642373007569349",
+    "in_reply_to_user_id": "2102797599933923328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113139092993274313",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oTvTor 蹲蹲！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1203,
+        "media_key": "3_2113139077759508480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNgy5raIAAVpUp.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1777,
+        "media_key": "3_2113139077822451712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNgy56akAATmhW.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2113139092993274313",
+        "created_at": "2026-10-26T08:56:44.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:56:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114642373007569349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2102797599933923328",
+              "start": 0,
+              "username": "oTvTor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114642373007569349",
+        "in_reply_to_user_id": "2102797599933923328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113139092993274313",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oTvTor 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113139077759508480",
+            "3_2113139077822451712"
+          ]
+        },
+        "author_id": "2102797599933923328",
+        "conversation_id": "2113139092993274313",
+        "created_at": "2026-10-22T05:23:14.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:23:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113139092993274313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nuVMsqTJoo",
+              "end": 140,
+              "expanded_url": "https://x.com/oTvTor/status/2113139092993274313/photo/1",
+              "media_key": "3_2113139077759508480",
+              "start": 117,
+              "url": "https://t.co/nuVMsqTJoo"
+            },
+            {
+              "display_url": "pic.x.com/nuVMsqTJoo",
+              "end": 140,
+              "expanded_url": "https://x.com/oTvTor/status/2113139092993274313/photo/1",
+              "media_key": "3_2113139077822451712",
+              "start": 117,
+              "url": "https://t.co/nuVMsqTJoo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113139092993274313",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113139077759508480"
+          },
+          {
+            "media_key": "3_2113139077822451712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 9144,
+          "like_count": 95,
+          "quote_count": 1,
+          "reply_count": 74,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "500fo感谢!!!!&gt;_&lt;\n没有太多钱所以抽5个5.2r吧!!!!\n转发评论这条然后关注我就可以啦\n我会查主页回fo(ˊo̴̶̷̤  ̫ o̴̶̷̤ˋ)我不回fo的也是可以参与的!!\n10.26晚上开♡(.◜ω◝.)♡ https://t.co/nuVMsqTJoo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114642373007569349",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 361,
+          "like_count": 2454,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 764
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T16:35:16.000Z",
+        "description": "娥是薏米！备用@yimiTvT\n06/心理生理都是女/双相/od/自伤/同类互fo\n!!!置顶p2倒数第二排删掉了!!不接那种!!我有晕屌症",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "yimiTvT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/dmDJo7IXTl"
+              }
+            ]
+          }
+        },
+        "id": "2102797599933923328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113903701270405485",
+        "name": "薏米TvT",
+        "pinned_tweet_id": "2111687541007200755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102797599933923328/1790362012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 189,
+          "like_count": 3531,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 886
+        },
+        "url": "https://t.co/dmDJo7IXTl",
+        "username": "oTvTor",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2123036027657060711",
+    "created_at": "2026-11-18T12:50:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T13:50:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123036027657060711"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2114943266651348992",
+          "start": 3,
+          "username": "Kumon5ts2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123036027657060711",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123030563846254752",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kumon5ts2: 我是了了我來當門檻妹了，可以線下\n價格：66/88/128/328/520。可以互轉。\n66可以加我的微信，88我會隨機回覆你的私訊，並且可以和我玩遊戲。128我會主動給你發消息。328可以當你的電子寵物。520可以當你的電子女友。\n問現下價格需要…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 680,
+        "media_key": "3_2123030543109378048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaFB9lW0AAVIj0.jpg",
+        "width": 503
+      },
+      {
+        "height": 680,
+        "media_key": "3_2123030543101030400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaFB9jXcAAfu0o.jpg",
+        "width": 510
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2123036027657060711",
+        "created_at": "2026-11-18T12:50:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123036027657060711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2114943266651348992",
+              "start": 3,
+              "username": "Kumon5ts2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123036027657060711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123030563846254752",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kumon5ts2: 我是了了我來當門檻妹了，可以線下\n價格：66/88/128/328/520。可以互轉。\n66可以加我的微信，88我會隨機回覆你的私訊，並且可以和我玩遊戲。128我會主動給你發消息。328可以當你的電子寵物。520可以當你的電子女友。\n問現下價格需要…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123030543109378048",
+            "3_2123030543101030400"
+          ]
+        },
+        "author_id": "2114943266651348992",
+        "conversation_id": "2123030563846254752",
+        "created_at": "2026-11-18T12:28:25.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:28:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123030563846254752"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 143,
+              "start": 139,
+              "tag": "門檻妹"
+            },
+            {
+              "end": 148,
+              "start": 145,
+              "tag": "門檻"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/R7DrJ3EUbJ",
+              "end": 172,
+              "expanded_url": "https://x.com/Kumon5ts2/status/2123030563846254752/photo/1",
+              "media_key": "3_2123030543109378048",
+              "start": 149,
+              "url": "https://t.co/R7DrJ3EUbJ"
+            },
+            {
+              "display_url": "pic.x.com/R7DrJ3EUbJ",
+              "end": 172,
+              "expanded_url": "https://x.com/Kumon5ts2/status/2123030563846254752/photo/2",
+              "media_key": "3_2123030543101030400",
+              "start": 149,
+              "url": "https://t.co/R7DrJ3EUbJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123030563846254752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123030543109378048"
+          },
+          {
+            "media_key": "3_2123030543101030400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我是了了我來當門檻妹了，可以線下\n價格：66/88/128/328/520。可以互轉。\n66可以加我的微信，88我會隨機回覆你的私訊，並且可以和我玩遊戲。128我會主動給你發消息。328可以當你的電子寵物。520可以當你的電子女友。\n問現下價格需要過門檻。會隨機給門哥門姐畫畫\n#門檻妹  #門檻 https://t.co/R7DrJ3EUbJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123036027657060711",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 400,
+          "like_count": 3149,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 964
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T04:54:23.000Z",
+        "description": "我⋯⋯",
+        "id": "2114943266651348992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123033978819199431",
+        "name": "吃掉",
+        "pinned_tweet_id": "2123030563846254752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114943266651348992/1793563968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116986758726574080/cJEFq3vO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 42,
+          "like_count": 103,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "Kumon5ts2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

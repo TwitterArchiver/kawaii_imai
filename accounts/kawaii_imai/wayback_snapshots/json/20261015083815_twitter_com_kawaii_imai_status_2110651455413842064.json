@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2110380923212738627",
+    "created_at": "2026-10-15T08:38:15.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:38:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110651455413842064"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1925561449457623046",
+          "start": 0,
+          "username": "Sush1Tears"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110651455413842064",
+    "in_reply_to_user_id": "1925561449457623046",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110380923212738627",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sush1Tears 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2465,
+        "media_key": "3_2110380917088976896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmUQ0faAAA78aY.jpg",
+        "width": 1839
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2110380923212738627",
+        "created_at": "2026-10-15T08:38:15.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:38:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110651455413842064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1925561449457623046",
+              "start": 0,
+              "username": "Sush1Tears"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110651455413842064",
+        "in_reply_to_user_id": "1925561449457623046",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110380923212738627",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sush1Tears 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110380917088976896"
+          ]
+        },
+        "author_id": "1925561449457623046",
+        "conversation_id": "2110380923212738627",
+        "created_at": "2026-10-14T14:43:15.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:43:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110380923212738627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oWoxZJCPRO",
+              "end": 187,
+              "expanded_url": "https://x.com/Sush1Tears/status/2110380923212738627/photo/1",
+              "media_key": "3_2110380917088976896",
+              "start": 164,
+              "url": "https://t.co/oWoxZJCPRO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110380923212738627",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110380917088976896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2164,
+          "like_count": 66,
+          "quote_count": 2,
+          "reply_count": 62,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "101fo了!!\n\n我真的很感动😭 真的真的很感谢你们，让我能有机会达到三位数的fo，也很感谢你们一直以来的互动🫶❤️\n\n为了感谢你们，我会在这个推文评论区中留言并追踪了我的人中抽取五人送vx出红包：\n\n大奖：50r（1人）\n二奖：20r（1人）\n三奖：10r（3人）\n\n名单截止时间10月16日的18：00\n\n再次感谢你们🥹 https://t.co/oWoxZJCPRO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110651455413842064",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 335,
+          "like_count": 2239,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 674
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-22T14:36:58.000Z",
+        "description": "成年酗酒寿司 l 喜欢观察你们👀 l 暴论发表 l 全友好 l 寻找存在感 l 欢迎互关 l 欢迎随时找我聊天 我什么都会听的QwQ",
+        "id": "1925561449457623046",
+        "is_identity_verified": false,
+        "location": "我也不知道",
+        "most_recent_tweet_id": "2110508424190709774",
+        "name": "寿司好吃🍣",
+        "pinned_tweet_id": "2110380923212738627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1925561449457623046/1788158575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093757224720207872/B4Z4BR0U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 201,
+          "like_count": 1121,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 493
+        },
+        "url": "",
+        "username": "Sush1Tears",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

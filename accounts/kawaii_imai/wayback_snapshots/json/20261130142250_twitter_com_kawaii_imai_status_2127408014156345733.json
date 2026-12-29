@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127300645862490168",
+    "created_at": "2026-11-30T14:22:50.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127408014156345733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1908485213325582337",
+          "start": 0,
+          "username": "jiu061900"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127408014156345733",
+    "in_reply_to_user_id": "1908485213325582337",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127300645862490168",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiu061900 一两天…两三天这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127300645862490168",
+        "created_at": "2026-11-30T14:22:50.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127408014156345733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1908485213325582337",
+              "start": 0,
+              "username": "jiu061900"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127408014156345733",
+        "in_reply_to_user_id": "1908485213325582337",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127300645862490168",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiu061900 一两天…两三天这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2127300645862490168",
+        "created_at": "2026-11-30T07:16:11.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:16:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127300645862490168"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127300645862490168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1411,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家都多久o一次🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127408014156345733",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 424,
+          "like_count": 3331,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1044
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "查成分互fo喵 只回同类\n非健全 💊🩸infp-t  bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切  合法用药 遵医嘱 不卖药 没有渠道  TG: https://t.co/jmb8UOcow1 偶尔发梦向♡主页均是约的稿件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jiu0619w",
+                "end": 99,
+                "expanded_url": "http://t.me/jiu0619w",
+                "start": 76,
+                "url": "https://t.co/jmb8UOcow1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiu061900",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiu061900",
+                "start": 0,
+                "url": "https://t.co/7G8XTrbvFX"
+              }
+            ]
+          }
+        },
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "字母数字星球",
+        "most_recent_tweet_id": "2127385605768139180",
+        "name": "鸠",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125096847916281856/fQIsQIaa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 471,
+          "like_count": 2870,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 683
+        },
+        "url": "https://t.co/7G8XTrbvFX",
+        "username": "jiu061900",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

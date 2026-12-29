@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131318667501842807",
+    "created_at": "2026-12-11T09:22:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T10:22:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131318667501842807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2012932925646573568",
+          "start": 3,
+          "username": "xiaoguan0318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131318667501842807",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131258136417988806",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoguan0318: 1kfo 了喵～\n抽奖抽奖😋\n一等奖x1：一盒补子🍥（折25r）\n二等奖x2：咖啡or奶茶一杯🥤（折20）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 12. 13  22:0…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131318667501842807",
+        "created_at": "2026-12-11T09:22:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:22:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131318667501842807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2012932925646573568",
+              "start": 3,
+              "username": "xiaoguan0318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131318667501842807",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131258136417988806",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoguan0318: 1kfo 了喵～\n抽奖抽奖😋\n一等奖x1：一盒补子🍥（折25r）\n二等奖x2：咖啡or奶茶一杯🥤（折20）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 12. 13  22:0…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2012932925646573568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2131258136417988806",
+        "created_at": "2026-12-11T05:21:51.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131258136417988806"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131258136417988806",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1037,
+          "like_count": 50,
+          "quote_count": 2,
+          "reply_count": 40,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "1kfo 了喵～\n抽奖抽奖😋\n一等奖x1：一盒补子🍥（折25r）\n二等奖x2：咖啡or奶茶一杯🥤（折20）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 12. 13  22:00 用 Grok 开，无黑箱， 中奖@人 + 私信（不抽纯抽奖号/三无号）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131318667501842807",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 456,
+          "like_count": 3579,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1149
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T16:59:51.000Z",
+        "description": "生产日期20110318|翻车日期26.1025|mtf?mtx?|肥肠纯良(确信)|健全人|深柜|泛性恋|大多数时间心情良好|同类私信互fo喵|超级大醋坛子|焦虑型依恋身高177体重104斤",
+        "id": "2012932925646573568",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2131269776869904729",
+        "name": "关关🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2121320681384378779",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012932925646573568/1792860946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130877312774332417/VZOGEAUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 241,
+          "like_count": 3309,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 386
+        },
+        "url": "",
+        "username": "xiaoguan0318",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

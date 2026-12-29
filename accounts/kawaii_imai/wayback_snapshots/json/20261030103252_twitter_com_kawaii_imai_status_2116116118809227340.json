@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2116116118809227340",
+    "created_at": "2026-10-30T10:32:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:32:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116116118809227340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2096494030704259072",
+          "start": 3,
+          "username": "aranumono"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116116118809227340",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116037342532362330",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aranumono: 🤍我是音 400fo感谢...这是一个抽奖\n参与方式关注点赞转发  11月3日开♡\n1️⃣88rmb口令红包x1\n2️⃣52rmb口令红包x1\n3️⃣非互关x1：免费入好友位🚪\n互关x1：35r（一盒愈美片折现）\n♡໒꒰ྀིっ˕ -｡꒱ྀི১分割线…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116037210214744064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2soaZbwAA2_xh.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116037209065467904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2soWHbMAAADx-.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116037209061289984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2soWGbcAAcBhP.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116037209044422656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2soWCaEAAu0W7.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2116116118809227340",
+        "created_at": "2026-10-30T10:32:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:32:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116116118809227340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2096494030704259072",
+              "start": 3,
+              "username": "aranumono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116116118809227340",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116037342532362330",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aranumono: 🤍我是音 400fo感谢...这是一个抽奖\n参与方式关注点赞转发  11月3日开♡\n1️⃣88rmb口令红包x1\n2️⃣52rmb口令红包x1\n3️⃣非互关x1：免费入好友位🚪\n互关x1：35r（一盒愈美片折现）\n♡໒꒰ྀིっ˕ -｡꒱ྀི১分割线…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116037210214744064",
+            "3_2116037209065467904",
+            "3_2116037209061289984",
+            "3_2116037209044422656"
+          ]
+        },
+        "author_id": "2096494030704259072",
+        "conversation_id": "2116037342532362330",
+        "created_at": "2026-10-30T05:19:51.000Z",
+        "display_text_range": [
+          0,
+          176
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:19:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116037342532362330"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 176,
+              "start": 172,
+              "tag": "门槛妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IBvnGGTqou",
+              "end": 200,
+              "expanded_url": "https://x.com/aranumono/status/2116037342532362330/photo/1",
+              "media_key": "3_2116037210214744064",
+              "start": 177,
+              "url": "https://t.co/IBvnGGTqou"
+            },
+            {
+              "display_url": "pic.x.com/IBvnGGTqou",
+              "end": 200,
+              "expanded_url": "https://x.com/aranumono/status/2116037342532362330/photo/1",
+              "media_key": "3_2116037209065467904",
+              "start": 177,
+              "url": "https://t.co/IBvnGGTqou"
+            },
+            {
+              "display_url": "pic.x.com/IBvnGGTqou",
+              "end": 200,
+              "expanded_url": "https://x.com/aranumono/status/2116037342532362330/photo/1",
+              "media_key": "3_2116037209061289984",
+              "start": 177,
+              "url": "https://t.co/IBvnGGTqou"
+            },
+            {
+              "display_url": "pic.x.com/IBvnGGTqou",
+              "end": 200,
+              "expanded_url": "https://x.com/aranumono/status/2116037342532362330/photo/1",
+              "media_key": "3_2116037209044422656",
+              "start": 177,
+              "url": "https://t.co/IBvnGGTqou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116037342532362330",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116037210214744064"
+          },
+          {
+            "media_key": "3_2116037209065467904"
+          },
+          {
+            "media_key": "3_2116037209061289984"
+          },
+          {
+            "media_key": "3_2116037209044422656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2536,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "🤍我是音 400fo感谢...这是一个抽奖\n参与方式关注点赞转发  11月3日开♡\n1️⃣88rmb口令红包x1\n2️⃣52rmb口令红包x1\n3️⃣非互关x1：免费入好友位🚪\n互关x1：35r（一盒愈美片折现）\n♡໒꒰ྀིっ˕ -｡꒱ྀི১分割线♡\n后排求入门🥺我是混乱邪恶oder门槛妹 具体看置顶和简介..这次一定要有人理我拜托了quq\n#门槛妹 https://t.co/IBvnGGTqou"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116116118809227340",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 367,
+          "like_count": 2538,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 788
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T07:04:07.000Z",
+        "description": "我是音 同类欢迎互fo互转\n🚪66好友位 有高质量图包和自录过门解锁♡\n精力非常低...任何问题过门回复谢谢",
+        "id": "2096494030704259072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116103220754022824",
+        "name": "無邪気少女肉汁",
+        "pinned_tweet_id": "2112850089303810312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096494030704259072/1788678371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096494892021342208/5E5RXuyK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 469,
+          "following_count": 67,
+          "like_count": 488,
+          "listed_count": 1,
+          "media_count": 54,
+          "tweet_count": 168
+        },
+        "url": "",
+        "username": "aranumono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

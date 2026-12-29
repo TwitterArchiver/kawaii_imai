@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131057025815826613",
+    "created_at": "2026-12-11T02:59:51.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T03:59:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131222400469807572"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1799008147035820032",
+          "start": 0,
+          "username": "mingyue0119"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131222400469807572",
+    "in_reply_to_user_id": "1799008147035820032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131057025815826613",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mingyue0119 蹲蹲！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131057025815826613",
+        "created_at": "2026-12-11T02:59:51.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131222400469807572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1799008147035820032",
+              "start": 0,
+              "username": "mingyue0119"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131222400469807572",
+        "in_reply_to_user_id": "1799008147035820032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131057025815826613",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mingyue0119 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799008147035820032",
+        "conversation_id": "2131057025815826613",
+        "created_at": "2026-12-10T16:02:42.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:02:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131057025815826613"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131057025815826613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 714,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 45,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "400fo抽奖owo （我要自己o所以不抽药）\n一等奖：一杯瑞幸折现21r（1份）\n二等奖：一份麦当劳中薯折现12r（2份）\n三等奖：一瓶白魔爪折现8r（3份）\n关注转发点赞评论即可参与喵  许愿同属性非健全人来和我互fo  12月15日零点开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131222400469807572",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 446,
+          "following_count": 455,
+          "like_count": 3578,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1148
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-07T09:19:09.000Z",
+        "description": "ed/sd 双相/偶尔o点 /穿孔 /偶尔割 🩸低素质负能量人群 🚪52 纯绿陪聊\n最爱的宝宝是物语酱 我要和物语酱一直在一起",
+        "id": "1799008147035820032",
+        "is_identity_verified": false,
+        "location": "物语和明月的小窝中",
+        "most_recent_tweet_id": "2131105382370312255",
+        "name": "明月应如是",
+        "pinned_tweet_id": "2119716488680759550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799008147035820032/1729436670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129144687839903744/pR0hf1eA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 441,
+          "following_count": 280,
+          "like_count": 1088,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 741
+        },
+        "url": "",
+        "username": "mingyue0119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

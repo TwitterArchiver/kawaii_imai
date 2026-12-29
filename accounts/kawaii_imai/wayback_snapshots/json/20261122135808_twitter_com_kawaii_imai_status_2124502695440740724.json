@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2124491635874845172",
+    "created_at": "2026-11-22T13:58:08.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T14:58:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124502695440740724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2124460860550918144",
+          "start": 0,
+          "username": "Aech9528"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124502695440740724",
+    "in_reply_to_user_id": "2124460860550918144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124491635874845172",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aech9528 蹲一个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2124491635874845172",
+        "created_at": "2026-11-22T13:58:08.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:58:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124502695440740724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2124460860550918144",
+              "start": 0,
+              "username": "Aech9528"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124502695440740724",
+        "in_reply_to_user_id": "2124460860550918144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124491635874845172",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aech9528 蹲一个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124460860550918144",
+        "conversation_id": "2124491635874845172",
+        "created_at": "2026-11-22T13:14:11.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:14:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124491635874845172"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124491635874845172",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 115,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "同圈互关互fo\n本次第二期还是二十抽\n一等奖pr*1（折60r）   抽一人\n二等奖ym*1（折20r） 抽四人\n三等奖红包8.8r              抽六人\n安慰奖红包5.2r              抽九人\n参与条件关注+点赞+评论+转帖\n抽到的没满足以上条件作废重新抽一个\n11月30号准时开奖❤️❤️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124502695440740724",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 409,
+          "following_count": 411,
+          "like_count": 3204,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 986
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T11:13:07.000Z",
+        "description": "大号@Aech9527 也是小路/02年执证医师/中抑/利他属性互关互fo必回/会去互关串门/下面是我纸飞机联系方式可以加/万一封号有地方联系",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Aech9527"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+1js8MtFVCpBkM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+1js8MtFVCpBkMDg1",
+                "start": 0,
+                "url": "https://t.co/BNXq5QvUUF"
+              }
+            ]
+          }
+        },
+        "id": "2124460860550918144",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2124499143737679953",
+        "name": "Aech（小路2.0）（原账号冻结在申诉）",
+        "pinned_tweet_id": "2124491635874845172",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124460860550918144/1795346214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 57,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 58
+        },
+        "url": "https://t.co/BNXq5QvUUF",
+        "username": "Aech9528",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

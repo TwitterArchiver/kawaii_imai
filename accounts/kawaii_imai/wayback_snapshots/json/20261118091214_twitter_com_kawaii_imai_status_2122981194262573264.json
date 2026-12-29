@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2122779323077894189",
+    "created_at": "2026-11-18T09:12:14.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:12:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122981194262573264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1881149839364227072",
+          "start": 0,
+          "username": "jinitaimei123_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122981194262573264",
+    "in_reply_to_user_id": "1881149839364227072",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122779323077894189",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jinitaimei123_ 蹲蹲！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 260,
+        "media_key": "16_2122779306564997120",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXWgiEhbUAArGiP.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXWgiEhbUAArGiP.mp4"
+          }
+        ],
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2122779323077894189",
+        "created_at": "2026-11-18T09:12:14.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122981194262573264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1881149839364227072",
+              "start": 0,
+              "username": "jinitaimei123_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122981194262573264",
+        "in_reply_to_user_id": "1881149839364227072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122779323077894189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jinitaimei123_ 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122779306564997120"
+          ]
+        },
+        "author_id": "1881149839364227072",
+        "conversation_id": "2122779323077894189",
+        "created_at": "2026-11-17T19:50:04.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:50:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122779323077894189"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4GPEN9N22k",
+              "end": 77,
+              "expanded_url": "https://x.com/jinitaimei123_/status/2122779323077894189/photo/1",
+              "media_key": "16_2122779306564997120",
+              "start": 54,
+              "url": "https://t.co/4GPEN9N22k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122779323077894189",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2122779306564997120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1383,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 57,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "终于200fo了搞下抽奖\n关注＋转发＋评论参加\n一等奖52\n二等奖20\n三等奖13.14\n11.21号开奖 https://t.co/4GPEN9N22k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122981194262573264",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 398,
+          "like_count": 3137,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 958
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-20T01:21:01.000Z",
+        "description": "=荒芜|sh|od|低浮上|有事联系 3661058065@qq.com",
+        "id": "1881149839364227072",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2122978820076790218",
+        "name": "abcdefyyy",
+        "pinned_tweet_id": "2073217845002179050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881149839364227072/1772469396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085524430042562560/oU-4jjT9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 796,
+          "like_count": 23752,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1486
+        },
+        "url": "",
+        "username": "jinitaimei123_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

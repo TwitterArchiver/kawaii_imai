@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2122902178067304486",
+    "created_at": "2026-11-18T09:14:29.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:14:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122981758836826557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2056703191597920256",
+          "start": 0,
+          "username": "Mandrakeflowers"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122981758836826557",
+    "in_reply_to_user_id": "2056703191597920256",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122902178067304486",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mandrakeflowers 是加巴喷丁🤤蹲蹲！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 127,
+        "media_key": "3_2122902172795052032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYQR05aoAAnw_F.jpg",
+        "width": 296
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2122902178067304486",
+        "created_at": "2026-11-18T09:14:29.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122981758836826557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2056703191597920256",
+              "start": 0,
+              "username": "Mandrakeflowers"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122981758836826557",
+        "in_reply_to_user_id": "2056703191597920256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122902178067304486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mandrakeflowers 是加巴喷丁🤤蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122902172795052032"
+          ]
+        },
+        "author_id": "2056703191597920256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2122902178067304486",
+        "created_at": "2026-11-18T03:58:15.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:58:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122902178067304486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zUVwg9bbXa",
+              "end": 120,
+              "expanded_url": "https://x.com/Mandrakeflowers/status/2122902178067304486/photo/1",
+              "media_key": "3_2122902172795052032",
+              "start": 97,
+              "url": "https://t.co/zUVwg9bbXa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122902178067304486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122902172795052032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 651,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "500fo快樂！\n開個抽獎\n一等獎50g加巴噴丁(1個)\n二等獎10g加巴噴丁(5個)\n三等獎5g加巴噴丁(10個)\n安慰獎小糖果一把(20個)\n關注轉發點讚評論抽獎\n(（医师处方使用药品）) https://t.co/zUVwg9bbXa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122981758836826557",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 399,
+          "like_count": 3140,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 960
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T11:48:15.000Z",
+        "description": "你看那通天的巨塔 每時每刻都有人往下跳 小時候不懂 以為那是雪花‖男朋友@Melvin2048‖唯一摯友@seeFvn‖友LGBTQ+‖查主頁成分同類回fo‖不提供任何渠道再問block",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 36,
+                "username": "Melvin2048"
+              },
+              {
+                "end": 59,
+                "start": 52,
+                "username": "seeFvn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Ekouuuuuu",
+                "end": 23,
+                "expanded_url": "http://t.me/Ekouuuuuu",
+                "start": 0,
+                "url": "https://t.co/PxSkNvdmWd"
+              }
+            ]
+          }
+        },
+        "id": "2056703191597920256",
+        "is_identity_verified": false,
+        "location": "罌粟花與你/3lue",
+        "most_recent_tweet_id": "2122981588069929368",
+        "name": "最後一株Mandrake",
+        "pinned_tweet_id": "2121438989525901737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056703191597920256/1794914402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122650964327022592/2tzXbfGY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 508,
+          "following_count": 326,
+          "like_count": 5170,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 1156
+        },
+        "url": "https://t.co/PxSkNvdmWd",
+        "username": "Mandrakeflowers",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

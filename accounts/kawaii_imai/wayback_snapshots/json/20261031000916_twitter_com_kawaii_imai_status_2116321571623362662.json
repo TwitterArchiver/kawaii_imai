@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2116321571623362662",
+    "created_at": "2026-10-31T00:09:16.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T01:09:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116321571623362662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1596794857179459584",
+          "start": 3,
+          "username": "1227uwu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116321571623362662",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116205660962705790",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1227uwu: 转抽一份iso，非偏包u\n应该还会附赠点普瑞\n不抽主页什么都没有的三无小号\n11.4开\n转+关+评参与"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2116321571623362662",
+        "created_at": "2026-10-31T00:09:16.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T01:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116321571623362662"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596794857179459584",
+              "start": 3,
+              "username": "1227uwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116321571623362662",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116205660962705790",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1227uwu: 转抽一份iso，非偏包u\n应该还会附赠点普瑞\n不抽主页什么都没有的三无小号\n11.4开\n转+关+评参与"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596794857179459584",
+        "conversation_id": "2116205660962705790",
+        "created_at": "2026-10-30T16:28:41.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:28:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116205660962705790"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116205660962705790",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 706,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "转抽一份iso，非偏包u\n应该还会附赠点普瑞\n不抽主页什么都没有的三无小号\n11.4开\n转+关+评参与"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116321571623362662",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 346,
+          "following_count": 367,
+          "like_count": 2545,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 792
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T09:15:49.000Z",
+        "description": "轻/轻羽｜bpd｜asd｜友跨｜自伤行为｜精神状态不是很良好｜直fo会查成分选择性回｜仅记录生活｜有需要可以陪你聊天不用钱｜只是按医嘱处方正常服药",
+        "id": "1596794857179459584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116211283251036318",
+        "name": "今天过得还好吗",
+        "pinned_tweet_id": "2060295656242299093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596794857179459584/1775115230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597873722852970498/Zq1iYwd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 149,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 446
+        },
+        "url": "",
+        "username": "1227uwu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

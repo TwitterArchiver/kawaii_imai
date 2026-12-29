@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2112504369442922571",
+    "created_at": "2026-10-20T12:36:13.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:36:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112523279110119642"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090508242518487040",
+          "start": 0,
+          "username": "Raindropmuii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112523279110119642",
+    "in_reply_to_user_id": "2090508242518487040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112504369442922571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raindropmuii 蹲蹲！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T12:36:13.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112523279110119642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090508242518487040",
+              "start": 0,
+              "username": "Raindropmuii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112523279110119642",
+        "in_reply_to_user_id": "2090508242518487040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112504369442922571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raindropmuii 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090508242518487040",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T11:21:04.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112504369442922571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112504369442922571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1119,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 50,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝百fo抽奖帖\n一等奖:66CNY 一名\n二等奖:33CNY 一名\n三等奖:11CNY 三名\n关注转发点赞评论即可参与  10月24日零点开奖 由Gork开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112523279110119642",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 348,
+          "like_count": 2326,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 713
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T18:40:04.000Z",
+        "description": "=三三\n一个双相和重度焦虑的问题儿童。\n我的天呐，不挽春大人@S4UFML",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 30,
+                "username": "S4UFML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raindropmuii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raindropmuii",
+                "start": 0,
+                "url": "https://t.co/QjTwJgM8Ho"
+              }
+            ]
+          }
+        },
+        "id": "2090508242518487040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112522668876697919",
+        "name": "Ritsuka",
+        "pinned_tweet_id": "2111613257035460674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090508242518487040/1791773858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 180,
+          "like_count": 1843,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 992
+        },
+        "url": "https://t.co/QjTwJgM8Ho",
+        "username": "Raindropmuii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

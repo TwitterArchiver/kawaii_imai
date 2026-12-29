@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2113465195171557431",
+    "created_at": "2026-10-23T13:14:05.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:14:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113619974141202626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1354794252790718466",
+          "start": 0,
+          "username": "yama23063121"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113619974141202626",
+    "in_reply_to_user_id": "1354794252790718466",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113465195171557431",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yama23063121 蹲一个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2113465195171557431",
+        "created_at": "2026-10-23T13:14:05.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:14:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113619974141202626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1354794252790718466",
+              "start": 0,
+              "username": "yama23063121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113619974141202626",
+        "in_reply_to_user_id": "1354794252790718466",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113465195171557431",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yama23063121 蹲一个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1354794252790718466",
+        "conversation_id": "2113465195171557431",
+        "created_at": "2026-10-23T02:59:03.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:59:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113465195171557431"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113465195171557431",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5263,
+          "like_count": 165,
+          "quote_count": 0,
+          "reply_count": 138,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "今日霜降，秋天的最后一次回眸，马上就要入冬啦，\n在这里抽3位小宝宝每人20r【奶茶钱】呀～\n限粉丝领取，点赞评论哦，今晚十点开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113619974141202626",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 356,
+          "like_count": 2385,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 739
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-28T14:11:43.000Z",
+        "description": "好色之徒/随机发布的不专业男喘/infj/switch/字母圈5年云冲浪爱好者/私信会回复/饭盒，ngl，门槛暂时不添加，赞赏码备注微信号详见置顶\n门槛详见置顶哦（帖子旁边的箭头点开:)！\n推广请私信\n饭盒账号在这里https://t.co/gWcXohha77",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "moqian5555.fanbox.cc",
+                "end": 131,
+                "expanded_url": "http://moqian5555.fanbox.cc",
+                "start": 108,
+                "url": "https://t.co/gWcXohha77"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yama23063121",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yama23063121",
+                "start": 0,
+                "url": "https://t.co/rHov5Og9Tp"
+              }
+            ]
+          }
+        },
+        "id": "1354794252790718466",
+        "is_identity_verified": false,
+        "location": "来和我一起匿名聊天吧！",
+        "most_recent_tweet_id": "2113551103614988750",
+        "name": "墨千千千要有钱",
+        "pinned_tweet_id": "2112402669906313292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1354794252790718466/1764493895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112136248072744960/zM0u3oEn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11157,
+          "following_count": 764,
+          "like_count": 11188,
+          "listed_count": 11,
+          "media_count": 456,
+          "tweet_count": 5848
+        },
+        "url": "https://t.co/rHov5Og9Tp",
+        "username": "yama23063121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

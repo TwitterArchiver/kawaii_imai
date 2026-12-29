@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127297025297559881",
+    "created_at": "2026-12-01T00:39:35.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:39:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127563224795275290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2098001725835870208",
+          "start": 0,
+          "username": "drugabuser01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127563224795275290",
+    "in_reply_to_user_id": "2098001725835870208",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127297025297559881",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@drugabuser01 恭喜！蹲蹲蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1575,
+        "media_key": "3_2127297000714682369",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWtWetaQAEkoHI.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127297025297559881",
+        "created_at": "2026-12-01T00:39:35.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127563224795275290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2098001725835870208",
+              "start": 0,
+              "username": "drugabuser01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127563224795275290",
+        "in_reply_to_user_id": "2098001725835870208",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127297025297559881",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@drugabuser01 恭喜！蹲蹲蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127297000714682369"
+          ]
+        },
+        "author_id": "2098001725835870208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2127297025297559881",
+        "created_at": "2026-11-30T07:01:48.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:01:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127297025297559881"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/24cOtNWZ4a",
+              "end": 193,
+              "expanded_url": "https://x.com/drugabuser01/status/2127297025297559881/photo/1",
+              "media_key": "3_2127297000714682369",
+              "start": 170,
+              "url": "https://t.co/24cOtNWZ4a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127297025297559881",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127297000714682369"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1245,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 53,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "这是一个若酱200粉fo的抽奖帖！😽😽不知道为什么前阵子发了两个药物报告一下就涨了好多fo……🥺由于若酱是个若智不会邮快递什么的，这个粉fo就抽一点rmb请大家吃好吃的喵😼🍬\n关赞评转参与！\n一等奖:52cny✖️1\n二等奖:25cny✖️1\n三等奖:13.14cny✖️1\n这周天12.6中午12:00用grok开奖！期待大家参与喵😻😻 https://t.co/24cOtNWZ4a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127563224795275290",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 425,
+          "following_count": 426,
+          "like_count": 3335,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1052
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T10:54:49.000Z",
+        "description": "我是若！很高兴认识推上的uu🥹❤️‍🔥这是一条简要的个人属性👇\n08 | 生理女心理无性 | 友好一切😽 |  双相伴混合特征 | 温良 | 💊全肯定😻 希望你能再靠近我一点点，了解更多简介上没有的我！😼😼\n愿望是未来某天lsd大麻ecstasy合法化、、我直接当小兵刷了😋\n\n我给x当pyq刷了",
+        "id": "2098001725835870208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127297025297559881",
+        "name": "DRUG ABUSER",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098001725835870208/1790575045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098003480896274432/fy57aJhr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 176,
+          "like_count": 4571,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 943
+        },
+        "url": "",
+        "username": "drugabuser01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

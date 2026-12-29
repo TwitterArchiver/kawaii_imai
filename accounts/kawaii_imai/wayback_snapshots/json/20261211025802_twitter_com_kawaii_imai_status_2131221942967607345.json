@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131130862809006274",
+    "created_at": "2026-12-11T02:58:02.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T03:58:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131221942967607345"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "461555773",
+          "start": 0,
+          "username": "MikanTsumiki99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131221942967607345",
+    "in_reply_to_user_id": "461555773",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131130862809006274",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MikanTsumiki99 蹲蹲呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 841,
+        "media_key": "3_2131130833046220800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZNMM5GaMAAWZX2.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2131130848611278848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZNMNzFaIAATQzW.jpg",
+        "width": 869
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131130862809006274",
+        "created_at": "2026-12-11T02:58:02.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131221942967607345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "461555773",
+              "start": 0,
+              "username": "MikanTsumiki99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131221942967607345",
+        "in_reply_to_user_id": "461555773",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131130862809006274",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MikanTsumiki99 蹲蹲呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131130833046220800",
+            "3_2131130848611278848"
+          ]
+        },
+        "author_id": "461555773",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2131130862809006274",
+        "created_at": "2026-12-10T20:56:06.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T21:56:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131130862809006274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+kgmev3ELKWEzY…",
+              "end": 162,
+              "expanded_url": "https://t.me/+kgmev3ELKWEzYTMx",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2130978782513377280/kL2qFgxu?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130978782513377280/kL2qFgxu?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 139,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+kgmev3ELKWEzYTMx",
+              "url": "https://t.co/mQ1F2jMHbL"
+            },
+            {
+              "display_url": "pic.x.com/0tJPElWwuo",
+              "end": 186,
+              "expanded_url": "https://x.com/MikanTsumiki99/status/2131130862809006274/photo/1",
+              "media_key": "3_2131130833046220800",
+              "start": 163,
+              "url": "https://t.co/0tJPElWwuo"
+            },
+            {
+              "display_url": "pic.x.com/0tJPElWwuo",
+              "end": 186,
+              "expanded_url": "https://x.com/MikanTsumiki99/status/2131130862809006274/photo/2",
+              "media_key": "3_2131130848611278848",
+              "start": 163,
+              "url": "https://t.co/0tJPElWwuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131130862809006274",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131130833046220800"
+          },
+          {
+            "media_key": "3_2131130848611278848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 656,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "3c-e,mxpr预购中！因为之前搞ghv（4-甲基ghb）这种物质犯蠢，故重新抽奖，之前抽过的致歉，这次不删\n在本消息转发评论加关注可参与抽奖！\n一等奖3c-e80mg/pr原粉20g\n二等奖3c-e70mg/pr原粉10g\n三等奖3c-e60mg/pr原粉5g\n欢迎进群🎉\nhttps://t.co/mQ1F2jMHbL https://t.co/0tJPElWwuo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131221942967607345",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 446,
+          "following_count": 454,
+          "like_count": 3577,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1146
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-11T22:52:41.000Z",
+        "description": "一个一般路过\n出售冷门rc新型rc‍🩹\nhttps://t.co/TLfYTXFSVB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+kgmev3ELKWEzY…",
+                "end": 43,
+                "expanded_url": "https://t.me/+kgmev3ELKWEzYTMx",
+                "start": 20,
+                "url": "https://t.co/TLfYTXFSVB"
+              }
+            ]
+          }
+        },
+        "id": "461555773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131130862809006274",
+        "name": "罪木实验室",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/461555773/1796900534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 25,
+          "like_count": 47,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "MikanTsumiki99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

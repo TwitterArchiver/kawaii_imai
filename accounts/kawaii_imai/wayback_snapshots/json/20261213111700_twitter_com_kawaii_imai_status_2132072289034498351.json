@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131668662067310716",
+    "created_at": "2026-12-13T11:17:00.000Z",
+    "display_text_range": [
+      10,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T12:17:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132072289034498351"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1901326914750738432",
+          "start": 0,
+          "username": "love_QMY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132072289034498351",
+    "in_reply_to_user_id": "1901326914750738432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131668662067310716",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@love_QMY 高中军训的时候很多女生会打水去厕所隔间擦身体…？不过这办法也不能长期用吧qaq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131668662067310716",
+        "created_at": "2026-12-13T11:17:00.000Z",
+        "display_text_range": [
+          10,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132072289034498351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1901326914750738432",
+              "start": 0,
+              "username": "love_QMY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132072289034498351",
+        "in_reply_to_user_id": "1901326914750738432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131668662067310716",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@love_QMY 高中军训的时候很多女生会打水去厕所隔间擦身体…？不过这办法也不能长期用吧qaq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1901326914750738432",
+        "conversation_id": "2131668662067310716",
+        "created_at": "2026-12-12T08:33:08.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T09:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131668662067310716"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131668662067310716",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 61230,
+          "like_count": 267,
+          "quote_count": 0,
+          "reply_count": 34,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "enn...\n住宿了...\n公共卫浴身体怎么藏\n急需！！！\n（把我想象的很性感就行）\n省的发个照片又说我卖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132072289034498351",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 453,
+          "following_count": 460,
+          "like_count": 3652,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1176
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-16T17:37:32.000Z",
+        "description": "无人在意的碎碎念角落@dltc238567",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "dltc238567"
+              }
+            ]
+          }
+        },
+        "id": "1901326914750738432",
+        "is_identity_verified": false,
+        "location": "猪猪城猪猪区猪猪小区 10086 号",
+        "most_recent_tweet_id": "2131944232323837955",
+        "name": "清梦",
+        "pinned_tweet_id": "1970759734128189737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901326914750738432/1742216222",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903614475594588160/boAd6fb0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1287,
+          "following_count": 542,
+          "like_count": 3217,
+          "listed_count": 4,
+          "media_count": 156,
+          "tweet_count": 1062
+        },
+        "url": "",
+        "username": "love_QMY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2117269257214193873",
+    "created_at": "2026-11-02T14:55:02.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:55:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117269257214193873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2117257928432644096",
+          "start": 3,
+          "username": "Lingyiebe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117269257214193873",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117265621679480859",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lingyiebe: 你萌好我是01，想和更多人互fo，来发个抽奖条\n抽一个🧧40，两个🧧13.14\n要求关注➕转发➕评论\n11.5号开\n我很温良，我不想和任何人吵架闹矛盾谢谢☺️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2117269257214193873",
+        "created_at": "2026-11-02T14:55:02.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117269257214193873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2117257928432644096",
+              "start": 3,
+              "username": "Lingyiebe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117269257214193873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117265621679480859",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lingyiebe: 你萌好我是01，想和更多人互fo，来发个抽奖条\n抽一个🧧40，两个🧧13.14\n要求关注➕转发➕评论\n11.5号开\n我很温良，我不想和任何人吵架闹矛盾谢谢☺️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2117257928432644096",
+        "conversation_id": "2117265621679480859",
+        "created_at": "2026-11-02T14:40:35.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:40:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117265621679480859"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117265621679480859",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "你萌好我是01，想和更多人互fo，来发个抽奖条\n抽一个🧧40，两个🧧13.14\n要求关注➕转发➕评论\n11.5号开\n我很温良，我不想和任何人吵架闹矛盾谢谢☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117269271839735840",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 352,
+          "following_count": 373,
+          "like_count": 2611,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 804
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T14:11:26.000Z",
+        "description": "一切都是命运安排好的\nOD💊｜自傷｜ed｜🚬",
+        "id": "2117257928432644096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117265621679480859",
+        "name": "01",
+        "pinned_tweet_id": "2117265621679480859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117257928432644096/1793629823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117258382352805888/vc2d-Rzo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 15,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "Lingyiebe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

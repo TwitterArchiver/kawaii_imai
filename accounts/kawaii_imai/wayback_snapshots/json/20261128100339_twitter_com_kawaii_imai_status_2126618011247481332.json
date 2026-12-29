@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2126268895183204637",
+    "created_at": "2026-11-28T10:03:39.000Z",
+    "display_text_range": [
+      15,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:03:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126618011247481332"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2071227667354140672",
+          "start": 0,
+          "username": "woozyfuzzyboi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126618011247481332",
+    "in_reply_to_user_id": "2071227667354140672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126268895183204637",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@woozyfuzzyboi 其实我能理解这个稿主（）她说这话大概率她妈对她并不是很好（有可能还有点重男轻女"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1069,
+        "media_key": "3_2126268874857562112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIGRrbawAAHLvN.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2364,
+        "media_key": "3_2126268881866305537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIGSFibsAEbLhr.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2212,
+        "media_key": "3_2126268888879116288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIGSfqasAA9gFP.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2126268895183204637",
+        "created_at": "2026-11-28T10:03:39.000Z",
+        "display_text_range": [
+          15,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:03:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126618011247481332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2071227667354140672",
+              "start": 0,
+              "username": "woozyfuzzyboi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126618011247481332",
+        "in_reply_to_user_id": "2071227667354140672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126268895183204637",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@woozyfuzzyboi 其实我能理解这个稿主（）她说这话大概率她妈对她并不是很好（有可能还有点重男轻女"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126268874857562112",
+            "3_2126268881866305537",
+            "3_2126268888879116288"
+          ]
+        },
+        "author_id": "2071227667354140672",
+        "conversation_id": "2126268895183204637",
+        "created_at": "2026-11-27T10:56:23.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:56:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126268895183204637"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PJqY45bgZ7",
+              "end": 161,
+              "expanded_url": "https://x.com/woozyfuzzyboi/status/2126268895183204637/photo/1",
+              "media_key": "3_2126268874857562112",
+              "start": 138,
+              "url": "https://t.co/PJqY45bgZ7"
+            },
+            {
+              "display_url": "pic.x.com/PJqY45bgZ7",
+              "end": 161,
+              "expanded_url": "https://x.com/woozyfuzzyboi/status/2126268895183204637/photo/2",
+              "media_key": "3_2126268881866305537",
+              "start": 138,
+              "url": "https://t.co/PJqY45bgZ7"
+            },
+            {
+              "display_url": "pic.x.com/PJqY45bgZ7",
+              "end": 161,
+              "expanded_url": "https://x.com/woozyfuzzyboi/status/2126268895183204637/photo/3",
+              "media_key": "3_2126268888879116288",
+              "start": 138,
+              "url": "https://t.co/PJqY45bgZ7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126268895183204637",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126268874857562112"
+          },
+          {
+            "media_key": "3_2126268881866305537"
+          },
+          {
+            "media_key": "3_2126268888879116288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 4934,
+          "like_count": 50,
+          "quote_count": 6,
+          "reply_count": 16,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "刷到這個我還挺好奇酷兒們會怎麼想的，，，\n我覺得子宮並沒有ta們說的那麼重要，稿主的慶幸我也是可以理解的。我反倒不理解為什麼評論區對此反應會這麼大……有反應能理解、但反應大到覺得“生稿主不如生叉燒”就理解不能了。\n\n*黑話翻譯：gz＝稿主，貓貓＝媽媽，高孝＝高考，腐木＝父母 https://t.co/PJqY45bgZ7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126618011247481332",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 419,
+          "like_count": 3301,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1026
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-28T13:45:28.000Z",
+        "description": "🏳️‍⚧️ˢᵒᶠᵗ ᶠᵘᶻᶻʸ ᵇᵒʸ\n\n🍷一条脱离了｜高级趣味｜的公狗🐩\n\n👩‍❤️‍💋‍👨和心爱的女孩｜每日24h｜负距离接触🧠\n\n✈️全国不飞｜定居农村｜旅游1国1省\n\n💸莫欺少年穷｜莫欺中年穷｜莫欺老年穷\n\n@SOFTFUZZYMAN505",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 108,
+                "username": "SOFTFUZZYMAN505"
+              }
+            ]
+          }
+        },
+        "id": "2071227667354140672",
+        "is_identity_verified": false,
+        "location": "🩵🩷🤍🩷🩵",
+        "most_recent_tweet_id": "2126279930438893832",
+        "name": "沉睡小男仆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071227667354140672/1785226715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107640242086051840/A3AuMYsb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 241,
+          "like_count": 6168,
+          "listed_count": 0,
+          "media_count": 463,
+          "tweet_count": 4427
+        },
+        "url": "",
+        "username": "woozyfuzzyboi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

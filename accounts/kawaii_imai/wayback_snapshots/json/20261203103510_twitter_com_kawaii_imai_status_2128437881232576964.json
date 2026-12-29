@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2128424583858728990",
+    "created_at": "2026-12-03T10:35:10.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T11:35:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128437881232576964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1840329622145437696",
+          "start": 0,
+          "username": "Poll671785"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128437881232576964",
+    "in_reply_to_user_id": "1840329622145437696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128424583858728990",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Poll671785 恭喜！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2128424583858728990",
+        "created_at": "2026-12-03T10:35:10.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:35:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128437881232576964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1840329622145437696",
+              "start": 0,
+              "username": "Poll671785"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128437881232576964",
+        "in_reply_to_user_id": "1840329622145437696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128424583858728990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poll671785 恭喜！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1840329622145437696",
+        "conversation_id": "2128424583858728990",
+        "created_at": "2026-12-03T09:42:19.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:42:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128424583858728990"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128424583858728990",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 188,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "纳尼？怎么突然就500fo了\n抽一下吧\n1.30元\n2.20元\n3.10元\n呜呜呜，最近没钱了，评论+关注参与，嘻嘻嘻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128437881232576964",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 433,
+          "following_count": 434,
+          "like_count": 3395,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1078
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-29T09:56:21.000Z",
+        "description": "MTF｜非家长党｜非天赋党｜深柜ing｜穷\n生产日期：2010/03/04\n身高173 肩宽42+？(呜呜呜呜) \n起名废｜动漫游戏宅｜不善言辞\n被中英文折磨中…..｜物化M2受益者\n游戏：光遇 原神 ABI/AB CS2 CityShyline \n坐标香港🇭🇰\n其他：不知道怎么写",
+        "id": "1840329622145437696",
+        "is_identity_verified": false,
+        "location": "香港🇭🇰",
+        "most_recent_tweet_id": "2128424583858728990",
+        "name": "🍥 Evanjel🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071878275631038464/5em4Wp_g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 518,
+          "following_count": 811,
+          "like_count": 279,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 168
+        },
+        "url": "",
+        "username": "Poll671785",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

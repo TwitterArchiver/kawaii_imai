@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2132044876758073417",
+    "created_at": "2026-12-13T09:28:04.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:28:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132044876758073417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2127645521410211840",
+          "start": 3,
+          "username": "Yuki1161_y33"
+        },
+        {
+          "end": 28,
+          "id": "2131718325990481920",
+          "start": 18,
+          "username": "kyaru_y33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132044876758073417",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131993017456419095",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_y33: @kyaru_y33 这个是小策的日常号，不锁推\n可以请小伙伴们转发关注一下吗\n从此条帖子下面抽3位，8.8🧧\n我爱你们！请转达"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2132044876758073417",
+        "created_at": "2026-12-13T09:28:04.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:28:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132044876758073417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2127645521410211840",
+              "start": 3,
+              "username": "Yuki1161_y33"
+            },
+            {
+              "end": 28,
+              "id": "2131718325990481920",
+              "start": 18,
+              "username": "kyaru_y33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132044876758073417",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131993017456419095",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_y33: @kyaru_y33 这个是小策的日常号，不锁推\n可以请小伙伴们转发关注一下吗\n从此条帖子下面抽3位，8.8🧧\n我爱你们！请转达"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2127645521410211840",
+        "conversation_id": "2131993017456419095",
+        "created_at": "2026-12-13T06:02:00.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T07:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131993017456419095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2131718325990481920",
+              "start": 0,
+              "username": "kyaru_y33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131993017456419095",
+        "in_reply_to_user_id": "2131718325990481920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 609,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "@kyaru_y33 这个是小策的日常号，不锁推\n可以请小伙伴们转发关注一下吗\n从此条帖子下面抽3位，8.8🧧\n我爱你们！请转达"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132044876758073417",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 451,
+          "following_count": 458,
+          "like_count": 3634,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1172
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-01T06:08:13.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n🐱💊🩸📷 /♿♿12/@kyaru_y33 所属\n@Cecey33 ❤️ @Yuki114514_DXM\n低价精品平壤槟榔需要可以DM我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 25,
+                "username": "kyaru_y33"
+              },
+              {
+                "end": 47,
+                "start": 39,
+                "username": "Cecey33"
+              },
+              {
+                "end": 66,
+                "start": 51,
+                "username": "Yuki114514_DXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy/clo",
+                "start": 0,
+                "url": "https://t.co/lLEGdb0Bxc"
+              }
+            ]
+          }
+        },
+        "id": "2127645521410211840",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2132035719967506678",
+        "name": "岐哥¹²#心宿二",
+        "pinned_tweet_id": "2131704558619406401",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127645521410211840/1796105603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132000326131814400/NQQGbCcl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 247,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 154
+        },
+        "url": "https://t.co/lLEGdb0Bxc",
+        "username": "Yuki1161_y33",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-12T11:51:39.000Z",
+        "description": "策策cece @Cecey33\n哥哥 @Yuki1161_y33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "Cecey33"
+              },
+              {
+                "end": 32,
+                "start": 19,
+                "username": "Yuki1161_y33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kyaru_y33",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kyaru_y33",
+                "start": 0,
+                "url": "https://t.co/Uqv0qSTY1k"
+              }
+            ]
+          }
+        },
+        "id": "2131718325990481920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131994717189738666",
+        "name": "kyaru",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2131718325990481920/1797077166",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131719187769053184/IaSHWkhw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 5,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 8
+        },
+        "url": "https://t.co/Uqv0qSTY1k",
+        "username": "kyaru_y33",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

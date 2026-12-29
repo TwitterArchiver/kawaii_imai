@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126693524213272576"
+      ],
+      "media_source_tweet_id": [
+        "2126693554508665089"
+      ]
+    },
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127053947022266390",
+    "created_at": "2026-11-29T14:55:54.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:55:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127053947022266390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1538535836148715520",
+          "start": 3,
+          "username": "jinghua77765851"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1KmGxBlt3I",
+          "end": 98,
+          "expanded_url": "https://x.com/jinghua77765851/status/2126693554508665089/photo/1",
+          "media_key": "3_2126693524213272576",
+          "start": 75,
+          "url": "https://t.co/1KmGxBlt3I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127053947022266390",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126693524213272576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126693554508665089",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jinghua77765851: ꒰ঌ关于我໒꒱\n＝鏡花\n🚬🔪🩸💊 精神分裂治疗中\n最大属性餐券妹\n基本无雷，非常好相处之人\n聊天互动大欢迎 https://t.co/1KmGxBlt3I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1572,
+        "media_key": "3_2126693524213272576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOIfhjbEAAKsnN.jpg",
+        "width": 1648
+      },
+      {
+        "height": 1968,
+        "media_key": "3_2126693532987715584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOIgCPacAA8NN8.jpg",
+        "width": 1500
+      },
+      {
+        "height": 2598,
+        "media_key": "3_2126693542932389888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOIgnSaIAA7hR9.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126693524213272576"
+          ],
+          "media_source_tweet_id": [
+            "2126693554508665089"
+          ]
+        },
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127053947022266390",
+        "created_at": "2026-11-29T14:55:54.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:55:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127053947022266390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1538535836148715520",
+              "start": 3,
+              "username": "jinghua77765851"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1KmGxBlt3I",
+              "end": 98,
+              "expanded_url": "https://x.com/jinghua77765851/status/2126693554508665089/photo/1",
+              "media_key": "3_2126693524213272576",
+              "start": 75,
+              "url": "https://t.co/1KmGxBlt3I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127053947022266390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126693524213272576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126693554508665089",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jinghua77765851: ꒰ঌ关于我໒꒱\n＝鏡花\n🚬🔪🩸💊 精神分裂治疗中\n最大属性餐券妹\n基本无雷，非常好相处之人\n聊天互动大欢迎 https://t.co/1KmGxBlt3I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126693524213272576",
+            "3_2126693532987715584",
+            "3_2126693542932389888"
+          ]
+        },
+        "author_id": "1538535836148715520",
+        "conversation_id": "2126693554508665089",
+        "created_at": "2026-11-28T15:03:50.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:03:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126693554508665089"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1KmGxBlt3I",
+              "end": 77,
+              "expanded_url": "https://x.com/jinghua77765851/status/2126693554508665089/photo/1",
+              "media_key": "3_2126693524213272576",
+              "start": 54,
+              "url": "https://t.co/1KmGxBlt3I"
+            },
+            {
+              "display_url": "pic.x.com/1KmGxBlt3I",
+              "end": 77,
+              "expanded_url": "https://x.com/jinghua77765851/status/2126693554508665089/photo/2",
+              "media_key": "3_2126693532987715584",
+              "start": 54,
+              "url": "https://t.co/1KmGxBlt3I"
+            },
+            {
+              "display_url": "pic.x.com/1KmGxBlt3I",
+              "end": 77,
+              "expanded_url": "https://x.com/jinghua77765851/status/2126693554508665089/photo/3",
+              "media_key": "3_2126693542932389888",
+              "start": 54,
+              "url": "https://t.co/1KmGxBlt3I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126693554508665089",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126693524213272576"
+          },
+          {
+            "media_key": "3_2126693532987715584"
+          },
+          {
+            "media_key": "3_2126693542932389888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 489,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "꒰ঌ关于我໒꒱\n＝鏡花\n🚬🔪🩸💊 精神分裂治疗中\n最大属性餐券妹\n基本无雷，非常好相处之人\n聊天互动大欢迎 https://t.co/1KmGxBlt3I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127053947022266390",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 423,
+          "following_count": 422,
+          "like_count": 3325,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1034
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T14:55:11.000Z",
+        "description": "同类请大胆直fo",
+        "id": "1538535836148715520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127007173419171914",
+        "name": "鏡花水中月",
+        "pinned_tweet_id": "2126693554508665089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538535836148715520/1795485535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 386,
+          "following_count": 338,
+          "like_count": 549,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 391
+        },
+        "url": "",
+        "username": "jinghua77765851",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

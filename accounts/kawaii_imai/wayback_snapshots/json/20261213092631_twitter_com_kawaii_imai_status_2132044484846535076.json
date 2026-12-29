@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131931148150571324",
+    "created_at": "2026-12-13T09:26:31.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:26:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132044484846535076"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2127645521410211840",
+          "start": 0,
+          "username": "Yuki1161_y33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132044484846535076",
+    "in_reply_to_user_id": "2127645521410211840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131931148150571324",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_y33 受体借我一下"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1288,
+        "media_key": "3_2131931140063891456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYkE5EaEAA4NRv.jpg",
+        "width": 852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131931148150571324",
+        "created_at": "2026-12-13T09:26:31.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:26:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132044484846535076"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2127645521410211840",
+              "start": 0,
+              "username": "Yuki1161_y33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132044484846535076",
+        "in_reply_to_user_id": "2127645521410211840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131931148150571324",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_y33 受体借我一下"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131931140063891456"
+          ]
+        },
+        "author_id": "2127645521410211840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131931148150571324",
+        "created_at": "2026-12-13T01:56:09.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T02:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131931148150571324"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uVyJjVm5Et",
+              "end": 30,
+              "expanded_url": "https://x.com/Yuki1161_y33/status/2131931148150571324/photo/1",
+              "media_key": "3_2131931140063891456",
+              "start": 7,
+              "url": "https://t.co/uVyJjVm5Et"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131931148150571324",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131931140063891456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1277,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "受体借我一下 https://t.co/uVyJjVm5Et"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132044484846535076",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 451,
+          "following_count": 458,
+          "like_count": 3632,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1171
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-01T06:08:13.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n🐱💊🩸📷 /♿♿12/@kyaru_y33 所属\n@Cecey33 ❤️ @Yuki114514_DXM\n低价精品平壤槟榔需要可以DM我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 25,
+                "username": "kyaru_y33"
+              },
+              {
+                "end": 47,
+                "start": 39,
+                "username": "Cecey33"
+              },
+              {
+                "end": 66,
+                "start": 51,
+                "username": "Yuki114514_DXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy/clo",
+                "start": 0,
+                "url": "https://t.co/lLEGdb0Bxc"
+              }
+            ]
+          }
+        },
+        "id": "2127645521410211840",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2132035719967506678",
+        "name": "岐哥¹²#心宿二",
+        "pinned_tweet_id": "2131704558619406401",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127645521410211840/1796105603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132000326131814400/NQQGbCcl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 247,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 154
+        },
+        "url": "https://t.co/lLEGdb0Bxc",
+        "username": "Yuki1161_y33",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

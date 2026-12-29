@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127563333243191299",
+    "created_at": "2026-12-01T00:40:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:40:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127563333243191299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2076225522560798720",
+          "start": 3,
+          "username": "misterQh41w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127563333243191299",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127385316969558138",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @misterQh41w: 500fo 了喵～\n✨咱也搞个抽奖：\n一等奖x1：一盒补子🍥（可以折现成25r）\n二等奖x2：咖啡or奶茶一杯🥤（私信我给你点哦）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 1…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127563333243191299",
+        "created_at": "2026-12-01T00:40:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:40:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127563333243191299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2076225522560798720",
+              "start": 3,
+              "username": "misterQh41w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127563333243191299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127385316969558138",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @misterQh41w: 500fo 了喵～\n✨咱也搞个抽奖：\n一等奖x1：一盒补子🍥（可以折现成25r）\n二等奖x2：咖啡or奶茶一杯🥤（私信我给你点哦）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 1…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076225522560798720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2127385316969558138",
+        "created_at": "2026-11-30T12:52:39.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127385316969558138"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127385316969558138",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3834,
+          "like_count": 94,
+          "quote_count": 0,
+          "reply_count": 63,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "500fo 了喵～\n✨咱也搞个抽奖：\n一等奖x1：一盒补子🍥（可以折现成25r）\n二等奖x2：咖啡or奶茶一杯🥤（私信我给你点哦）\n三等奖x3：5.21r红包🧧（vx/支付宝）\n\n❗️参与方式：\n关注 + 转推 + 点赞 + 评论即可\n\n⏰ 12. 5 22:00 用 Grok 开，无黑箱， 中奖@人 + 私信（不抽纯抽奖号/三无号）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127563333243191299",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 425,
+          "following_count": 427,
+          "like_count": 3336,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1053
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T08:42:27.000Z",
+        "description": "mtf&mtx🍥🏳️‍⚧️｜同类互fo｜出厂2007.02.07｜无证含糖｜hrt断断续续一年｜170cm/61kg（努力减肥ing）｜某不知名211在读｜精神状态稳定偶尔gd｜是一只水母🪼｜不见证｜",
+        "id": "2076225522560798720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127515077884744170",
+        "name": "阿梓今天吃什么🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076225522560798720/1783846074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121508113736220672/YO8V2cr6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 705,
+          "like_count": 2126,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 387
+        },
+        "url": "",
+        "username": "misterQh41w",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

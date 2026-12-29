@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2131391661242740840",
+    "created_at": "2026-12-11T14:51:57.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T15:51:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131401608680616265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1777559798512259072",
+          "start": 0,
+          "username": "De4tr0yer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131401608680616265",
+    "in_reply_to_user_id": "1777559798512259072",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131391661242740840",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@De4tr0yer 蹲蹲呀！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2131391661242740840",
+        "created_at": "2026-12-11T14:51:57.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T15:51:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131401608680616265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1777559798512259072",
+              "start": 0,
+              "username": "De4tr0yer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131401608680616265",
+        "in_reply_to_user_id": "1777559798512259072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131391661242740840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@De4tr0yer 蹲蹲呀！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1777559798512259072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2131391661242740840",
+        "created_at": "2026-12-11T14:12:26.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T15:12:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131391661242740840"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131391661242740840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 793,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "700fo了诶！好开心我发个抽奖\n20r x1 请喝茶百道的那个草莓杯那个好好喝\n5.2r x2\n原谅我每次都这么小气😭确实是没有多少钱……但是心意请收下！\n只抽同类会查主页（只要不是空白抽奖号就行）\n800fo开！grok抽喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131401616171655239",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 446,
+          "following_count": 457,
+          "like_count": 3601,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1159
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-09T04:51:02.000Z",
+        "description": "小晴｜od蛆音游痴｜查成分回fo｜防炸@qhrnksi_u｜不知道怎么回的消息不回｜比起私信更喜欢装熟互动",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "qhrnksi_u"
+              }
+            ]
+          }
+        },
+        "id": "1777559798512259072",
+        "is_identity_verified": false,
+        "location": "24時倦怠中",
+        "most_recent_tweet_id": "2131400741638304218",
+        "name": "晴霁之后定是终末的好天气",
+        "pinned_tweet_id": "2131165538701423007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1777559798512259072/1762138615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131165780083609600/jbqAHzLh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 561,
+          "like_count": 3223,
+          "listed_count": 2,
+          "media_count": 172,
+          "tweet_count": 2373
+        },
+        "url": "",
+        "username": "De4tr0yer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

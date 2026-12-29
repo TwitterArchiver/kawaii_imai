@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2112542548279677256",
+    "created_at": "2026-10-20T13:52:47.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:52:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112542548279677256"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kawaii_imai/st…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/kawaii_imai/status/2112542465249149367",
+          "start": 11,
+          "url": "https://t.co/iE34pyPPRs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112542548279677256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112542465249149367",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个小兰是好女孩吗🧐 https://t.co/iE34pyPPRs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2112542548279677256",
+        "created_at": "2026-10-20T13:52:47.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112542548279677256"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kawaii_imai/st…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/kawaii_imai/status/2112542465249149367",
+              "start": 11,
+              "url": "https://t.co/iE34pyPPRs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112542548279677256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112542465249149367",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个小兰是好女孩吗🧐 https://t.co/iE34pyPPRs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2112542465249149367",
+        "created_at": "2026-10-20T13:52:27.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:52:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112542465249149367"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112542465249149367",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有过性行为：❌\n有过男朋友：❌\n有过女朋友：✅\n户外露出:  ❌\n嗑过药：✅\n耍酒疯：❌\n挂过科：❌\n夜店约炮：❌\n抽过烟/用过电子烟：✅\n深吻多人：❌\n被留堂：✅\n参与斗殴:  ❌\n被抢救:   ❌\n让别人被抢救:  ❌\n被课堂赶出去:  ✅\n考试作弊：✅\n偷偷溜出家门：✅\n多次发自己情色内容:  ❌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112542548279677256",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 351,
+          "like_count": 2339,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 722
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

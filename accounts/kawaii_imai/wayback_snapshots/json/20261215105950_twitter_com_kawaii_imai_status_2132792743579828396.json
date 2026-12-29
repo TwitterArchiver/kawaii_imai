@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2132670792999809496",
+    "created_at": "2026-12-15T10:59:50.000Z",
+    "display_text_range": [
+      10,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:59:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132792743579828396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2094712362339303424",
+          "start": 0,
+          "username": "nwysmlee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132792743579828396",
+    "in_reply_to_user_id": "2094712362339303424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132670792999809496",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nwysmlee 我也遇到了。。。回关后的内容挺正常的但我还是屏蔽了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2227,
+        "media_key": "3_2132670779477381120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZjExkma0AAAdtY.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2202,
+        "media_key": "3_2132670787329126400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZjEyB2a8AAtJ_u.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2132670792999809496",
+        "created_at": "2026-12-15T10:59:50.000Z",
+        "display_text_range": [
+          10,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132792743579828396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2094712362339303424",
+              "start": 0,
+              "username": "nwysmlee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132792743579828396",
+        "in_reply_to_user_id": "2094712362339303424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132670792999809496",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nwysmlee 我也遇到了。。。回关后的内容挺正常的但我还是屏蔽了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132670779477381120",
+            "3_2132670787329126400"
+          ]
+        },
+        "author_id": "2094712362339303424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132670792999809496",
+        "created_at": "2026-12-15T02:55:14.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T03:55:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132670792999809496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2e6dR8vkzd",
+              "end": 44,
+              "expanded_url": "https://x.com/nwysmlee/status/2132670792999809496/photo/1",
+              "media_key": "3_2132670779477381120",
+              "start": 21,
+              "url": "https://t.co/2e6dR8vkzd"
+            },
+            {
+              "display_url": "pic.x.com/2e6dR8vkzd",
+              "end": 44,
+              "expanded_url": "https://x.com/nwysmlee/status/2132670792999809496/photo/2",
+              "media_key": "3_2132670787329126400",
+              "start": 21,
+              "url": "https://t.co/2e6dR8vkzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132670792999809496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132670779477381120"
+          },
+          {
+            "media_key": "3_2132670787329126400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4807,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这种诡异账号是晶吗还是什么我有点想双取了 https://t.co/2e6dR8vkzd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132792743579828396",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 459,
+          "following_count": 462,
+          "like_count": 3769,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1203
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T09:02:39.000Z",
+        "description": "直fo就是暗恋\n因为性格过于母拉拉被全宇宙恨\n爱看🏳️‍⚧️相关\n扩列交友互fo欢迎",
+        "id": "2094712362339303424",
+        "is_identity_verified": false,
+        "location": "四全家逼神学校",
+        "most_recent_tweet_id": "2132770322428346601",
+        "name": "黒",
+        "pinned_tweet_id": "2127133163399102658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094712362339303424/1794736203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123429159359975424/c1SZsP2J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 342,
+          "like_count": 638,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 179
+        },
+        "url": "",
+        "username": "nwysmlee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

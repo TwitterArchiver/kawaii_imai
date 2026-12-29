@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127407855561314662",
+    "created_at": "2026-11-30T14:22:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:22:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127407855561314662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2127399092913668096",
+          "start": 3,
+          "username": "Yuki1161_cece"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127407855561314662",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127403684627951834",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_cece: 大家好这里是岐哥11世⚠️/满门忠烈/马斯克最爱之人/💊🐱📷🩸🔪/上一世400fo被击杀\n\n多的我不多说了大家都是老朋友了老互关快回来，老规矩转帖+评论“戒”参与抽奖\n\n8个8.8r/4个自制pr胶囊6t（折现5r邮费自理）\n另外99.93…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1473,
+        "media_key": "3_2127403676340015104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYOX0YbUAAH8HW.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127407855561314662",
+        "created_at": "2026-11-30T14:22:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:22:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127407855561314662"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2127399092913668096",
+              "start": 3,
+              "username": "Yuki1161_cece"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127407855561314662",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127403684627951834",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_cece: 大家好这里是岐哥11世⚠️/满门忠烈/马斯克最爱之人/💊🐱📷🩸🔪/上一世400fo被击杀\n\n多的我不多说了大家都是老朋友了老互关快回来，老规矩转帖+评论“戒”参与抽奖\n\n8个8.8r/4个自制pr胶囊6t（折现5r邮费自理）\n另外99.93…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127403676340015104"
+          ]
+        },
+        "author_id": "2127399092913668096",
+        "conversation_id": "2127403684627951834",
+        "created_at": "2026-11-30T14:05:38.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127403684627951834"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RhtSCgF0rW",
+              "end": 165,
+              "expanded_url": "https://x.com/yukiuyfc/status/2127403684627951834/photo/1",
+              "media_key": "3_2127403676340015104",
+              "start": 142,
+              "url": "https://t.co/RhtSCgF0rW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127403684627951834",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127403676340015104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 164,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "大家好这里是岐哥11世⚠️/满门忠烈/马斯克最爱之人/💊🐱📷🩸🔪/上一世400fo被击杀\n\n多的我不多说了大家都是老朋友了老互关快回来，老规矩转帖+评论“戒”参与抽奖\n\n8个8.8r/4个自制pr胶囊6t（折现5r邮费自理）\n另外99.936%平壤槟榔在售中4r/1g\nDM了解详情 https://t.co/RhtSCgF0rW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127407855561314662",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 424,
+          "like_count": 3329,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1042
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-30T13:48:17.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n@Cecey33 爱人\n岐哥11世/混乱中立/欢迎交流",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "Cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy/clo",
+                "start": 0,
+                "url": "https://t.co/4mM6zHRwMD"
+              }
+            ]
+          }
+        },
+        "id": "2127399092913668096",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2127407539566633283",
+        "name": "岐哥¹¹#心宿二",
+        "pinned_tweet_id": "2127403684627951834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127399092913668096/1796046859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 19,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/4mM6zHRwMD",
+        "username": "Yuki1161_cece",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

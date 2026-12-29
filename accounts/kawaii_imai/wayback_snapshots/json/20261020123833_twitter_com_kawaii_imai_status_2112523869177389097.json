@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2112183431400665110",
+    "created_at": "2026-10-20T12:38:33.000Z",
+    "display_text_range": [
+      12,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:38:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112523869177389097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2082842023049216000",
+          "start": 0,
+          "username": "2_haru_ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112523869177389097",
+    "in_reply_to_user_id": "2082842023049216000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112183431400665110",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2_haru_ovo 水烟算吗（？）感觉很帅啊就去抽了，结果完全没感觉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2112183431400665110",
+        "created_at": "2026-10-20T12:38:33.000Z",
+        "display_text_range": [
+          12,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112523869177389097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2082842023049216000",
+              "start": 0,
+              "username": "2_haru_ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112523869177389097",
+        "in_reply_to_user_id": "2082842023049216000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112183431400665110",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2_haru_ovo 水烟算吗（？）感觉很帅啊就去抽了，结果完全没感觉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082842023049216000",
+        "conversation_id": "2112183431400665110",
+        "created_at": "2026-10-19T14:05:47.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112183431400665110"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112183431400665110",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 841,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哎我挺好奇推友们第一次接触抽烟是怎么样的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112523869177389097",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 350,
+          "like_count": 2331,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 717
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T14:54:13.000Z",
+        "description": "=haru小椿 备用@3_haru_ovo\nメンへラ 双相 惨圈妹  精神状态低下 \n🚪30纯绿好友位 口令 赞赏码打钱和互fo以外的dm🚫 不接线下非绿半绿任何别问我了\nthe best @tuantuan_oxo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "3_haru_ovo"
+              },
+              {
+                "end": 108,
+                "start": 95,
+                "username": "tuantuan_oxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/haruru66875",
+                "end": 23,
+                "expanded_url": "https://ngl.link/haruru66875",
+                "start": 0,
+                "url": "https://t.co/bqC9cQ2lgD"
+              }
+            ]
+          }
+        },
+        "id": "2082842023049216000",
+        "is_identity_verified": false,
+        "location": "长期接塔罗 20一问200包月 需要请dm",
+        "most_recent_tweet_id": "2112428657130226049",
+        "name": "未成椿",
+        "pinned_tweet_id": "2109518650285932705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082842023049216000/1790053886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112182610696994816/_7d3ygVv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 115,
+          "like_count": 592,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 950
+        },
+        "url": "https://t.co/bqC9cQ2lgD",
+        "username": "2_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

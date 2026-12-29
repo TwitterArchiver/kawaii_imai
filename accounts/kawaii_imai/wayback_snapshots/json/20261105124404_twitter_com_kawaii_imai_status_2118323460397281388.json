@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2118323460397281388",
+    "created_at": "2026-11-05T12:44:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:44:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118323460397281388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1846368308767105024",
+          "start": 3,
+          "username": "AmekuraNina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118323460397281388",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118321550235783464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AmekuraNina: 1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现… https://…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4027,
+        "media_key": "3_2118321487031799808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXKK0qbkAARsKz.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2118323460397281388",
+        "created_at": "2026-11-05T12:44:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:44:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118323460397281388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1846368308767105024",
+              "start": 3,
+              "username": "AmekuraNina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118323460397281388",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118321550235783464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AmekuraNina: 1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现… https://…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118321487031799808"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2118321550235783464",
+        "created_at": "2026-11-05T12:36:28.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:31:21.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118320261657428265",
+          "2118321550235783464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RW2poKcli0",
+              "end": 136,
+              "expanded_url": "https://x.com/AmekuraNina/status/2118321550235783464/photo/1",
+              "media_key": "3_2118321487031799808",
+              "start": 113,
+              "url": "https://t.co/RW2poKcli0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118321550235783464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118321487031799808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现\n活动时间为发帖日期(11月5日)至11月10日0点为止，总共5天哦，希望大家踊跃参加！\n\n参与条件依旧是关注仁奈的账号，点赞并转帖这个帖子\n开奖方式是随机数生成器抽取哦，保证公平，谢谢大家"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 177,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "1500fo纪念，今天顺便把之前答应好的千fo抽奖一块抽了吧。\n那么本期将依旧是抽选五位幸运儿\n分别送出：一份一等奖：宜家鲨鲨(大)，两份二等奖：一盒国补，两份三等奖：蓝粉白编织手绳一个\n\n以上奖品均可兑换为等值微信红包兑现 https://t.co/RW2poKcli0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118323460397281388",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 353,
+          "following_count": 377,
+          "like_count": 2738,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 837
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂\n活在每片褪色的记忆里，却在最美好的年华逝去\n正因心怀对死亡的向往，才更能抱起决心努力活下去\n\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人\n但是不友善我还是会屏蔽的",
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国济南",
+        "most_recent_tweet_id": "2118322814172467464",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1526,
+          "following_count": 883,
+          "like_count": 3931,
+          "listed_count": 3,
+          "media_count": 115,
+          "tweet_count": 889
+        },
+        "url": "",
+        "username": "AmekuraNina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2113458491516228083",
+    "created_at": "2026-10-23T13:13:31.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:13:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113619832042316185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2085058089536163840",
+          "start": 0,
+          "username": "Dynamite_Pill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113619832042316185",
+    "in_reply_to_user_id": "2085058089536163840",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113458491516228083",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dynamite_Pill 蹲蹲！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2113458491516228083",
+        "created_at": "2026-10-23T13:13:31.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:13:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113619832042316185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2085058089536163840",
+              "start": 0,
+              "username": "Dynamite_Pill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113619832042316185",
+        "in_reply_to_user_id": "2085058089536163840",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113458491516228083",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dynamite_Pill 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085058089536163840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2113458491516228083",
+        "created_at": "2026-10-23T02:32:25.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:32:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113458491516228083"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113458491516228083",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1601,
+          "like_count": 92,
+          "quote_count": 1,
+          "reply_count": 72,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "来做50fo的抽奖😚😚🤲！\n一等1个40r\n二等2个10r\n三等4个5r\n赞转评fo我！🥺🥺\n10.25晚上grok开但是我会手动筛选参与者👁️黄推无内容推抽奖推不要来！我只想给有灵魂的人🥺\n我只是想让我的好朋友们开心😚😚🤲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113619832042316185",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 356,
+          "like_count": 2384,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 738
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T17:40:22.000Z",
+        "description": "失败者（柠-chan）/这是我的日记本/给我点赞我会很开心！/互fo欢迎😚",
+        "id": "2085058089536163840",
+        "is_identity_verified": false,
+        "location": "神龛",
+        "most_recent_tweet_id": "2113616737707204904",
+        "name": "Dynamite_Pill",
+        "pinned_tweet_id": "2086107218362175644",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085058089536163840/1785951892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090457062434045952/7KtuowDe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 59,
+          "like_count": 3670,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 1460
+        },
+        "url": "",
+        "username": "Dynamite_Pill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2127697088930795540",
+    "created_at": "2026-12-02T02:57:07.000Z",
+    "display_text_range": [
+      7,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T03:57:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127960224271401106"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "rk4xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127960224271401106",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127936180385992714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rk4xe 两层密封袋和干燥剂还是没打过天气😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2127697088930795540",
+        "created_at": "2026-12-02T02:57:07.000Z",
+        "display_text_range": [
+          7,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T03:57:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127960224271401106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "rk4xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127960224271401106",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127936180385992714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rk4xe 两层密封袋和干燥剂还是没打过天气😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125163250828607489",
+        "conversation_id": "2127697088930795540",
+        "created_at": "2026-12-02T01:21:35.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127936180385992714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2046117898377379840",
+              "start": 0,
+              "username": "kawaii_imai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127936180385992714",
+        "in_reply_to_user_id": "2046117898377379840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127697088930795540",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kawaii_imai 酸奶葡萄纳的话就是受潮了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127960224271401106",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 433,
+          "following_count": 433,
+          "like_count": 3376,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1068
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "我是巧克力二世，改名防晶避避风头💊都回 友见证友跨友所有人 重度dxm爱好者 17岁身高163体重80斤 性别男 取向男 爱好男",
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2127936471852261626",
+        "name": "蔡徐坤爱od",
+        "pinned_tweet_id": "2127609584353427619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 426,
+          "following_count": 361,
+          "like_count": 834,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 497
+        },
+        "url": "",
+        "username": "rk4xe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

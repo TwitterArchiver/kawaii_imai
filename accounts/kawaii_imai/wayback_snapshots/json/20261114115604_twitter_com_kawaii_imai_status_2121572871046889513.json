@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2121048932776358384",
+    "created_at": "2026-11-14T11:56:04.000Z",
+    "display_text_range": [
+      14,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:56:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121572871046889513"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1947049438696058880",
+          "start": 0,
+          "username": "Evelyn_xanax"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121572871046889513",
+    "in_reply_to_user_id": "1947049438696058880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121048932776358384",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Evelyn_xanax 我草我也刷到这个🙂‍↔️"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2121048918125641728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW96wNQbAAABClV.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2640,
+        "media_key": "3_2121048924727414784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW96wl2aEAAoYUh.jpg",
+        "width": 1439
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2121048932776358384",
+        "created_at": "2026-11-14T11:56:04.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:56:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121572871046889513"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1947049438696058880",
+              "start": 0,
+              "username": "Evelyn_xanax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121572871046889513",
+        "in_reply_to_user_id": "1947049438696058880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121048932776358384",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Evelyn_xanax 我草我也刷到这个🙂‍↔️"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121048918125641728",
+            "3_2121048924727414784"
+          ]
+        },
+        "author_id": "1947049438696058880",
+        "conversation_id": "2121048932776358384",
+        "created_at": "2026-11-13T01:14:07.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:14:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121048932776358384"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eUZ6ZCVKYY",
+              "end": 27,
+              "expanded_url": "https://x.com/Evelyn_xanax/status/2121048932776358384/photo/1",
+              "media_key": "3_2121048918125641728",
+              "start": 4,
+              "url": "https://t.co/eUZ6ZCVKYY"
+            },
+            {
+              "display_url": "pic.x.com/eUZ6ZCVKYY",
+              "end": 27,
+              "expanded_url": "https://x.com/Evelyn_xanax/status/2121048932776358384/photo/2",
+              "media_key": "3_2121048924727414784",
+              "start": 4,
+              "url": "https://t.co/eUZ6ZCVKYY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121048932776358384",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121048918125641728"
+          },
+          {
+            "media_key": "3_2121048924727414784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 14580,
+          "like_count": 88,
+          "quote_count": 6,
+          "reply_count": 40,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "太搞了 https://t.co/eUZ6ZCVKYY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121572871046889513",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 391,
+          "like_count": 3036,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 931
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-20T21:43:18.000Z",
+        "description": "精神病 休学 女 infp\n 欢迎任何人互fo\n 大部分都是碎碎念呀\n偶尔发血",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xanax69587",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xanax69587",
+                "start": 0,
+                "url": "https://t.co/xdbSqqopCN"
+              }
+            ]
+          }
+        },
+        "id": "1947049438696058880",
+        "is_identity_verified": false,
+        "location": "神聖なXanax†",
+        "most_recent_tweet_id": "2121541261027065900",
+        "name": "異樣",
+        "pinned_tweet_id": "2031050502386209106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947049438696058880/1794341296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120247186189684736/N34paIDU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 334,
+          "following_count": 557,
+          "like_count": 5534,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1635
+        },
+        "url": "https://t.co/xdbSqqopCN",
+        "username": "Evelyn_xanax",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

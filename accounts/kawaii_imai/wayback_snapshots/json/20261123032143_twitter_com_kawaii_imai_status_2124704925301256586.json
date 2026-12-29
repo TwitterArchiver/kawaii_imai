@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2124704925301256586",
+    "created_at": "2026-11-23T03:21:43.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:21:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124704925301256586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1937925047458664449",
+          "start": 3,
+          "username": "WiaAir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124704925301256586",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124538555708080372",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @WiaAir: 一百fo了好开心！\nroll两个5.2一个6.6一个8.8\n四连参与 谢谢大家一路的支持和喜欢\n小寒没什么钱但想跟更多人交朋友！关注我的就会互fo\nps 如果没人的话我就黑幕互关了TAT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2124704925301256586",
+        "created_at": "2026-11-23T03:21:43.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:21:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124704925301256586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1937925047458664449",
+              "start": 3,
+              "username": "WiaAir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124704925301256586",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124538555708080372",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @WiaAir: 一百fo了好开心！\nroll两个5.2一个6.6一个8.8\n四连参与 谢谢大家一路的支持和喜欢\n小寒没什么钱但想跟更多人交朋友！关注我的就会互fo\nps 如果没人的话我就黑幕互关了TAT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1937925047458664449",
+        "conversation_id": "2124538555708080372",
+        "created_at": "2026-11-22T16:20:38.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:20:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124538555708080372"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124538555708080372",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 191,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "一百fo了好开心！\nroll两个5.2一个6.6一个8.8\n四连参与 谢谢大家一路的支持和喜欢\n小寒没什么钱但想跟更多人交朋友！关注我的就会互fo\nps 如果没人的话我就黑幕互关了TAT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124704925301256586",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 409,
+          "following_count": 411,
+          "like_count": 3208,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 988
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-25T17:26:44.000Z",
+        "description": "可以叫我小寒或W！/生理心理女/INTP/自伤🔪/od💊/烟酒👌/脑残智障精神病/文艺消肿比/纯血铜仁钕/\n匿名提问：https://t.co/5QvclcWDDF\n1.0：@AirWiaAir\n（备用）3.0：@CChilly_wwinter\n🦋指路：ChillyWinter",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 87,
+                "username": "AirWiaAir"
+              },
+              {
+                "end": 122,
+                "start": 106,
+                "username": "CChilly_wwinter"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/chilly_57586",
+                "end": 82,
+                "expanded_url": "https://ngl.link/chilly_57586",
+                "start": 59,
+                "url": "https://t.co/5QvclcWDDF"
+              }
+            ]
+          }
+        },
+        "id": "1937925047458664449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124538555708080372",
+        "name": "小寒2.00000",
+        "pinned_tweet_id": "2103411386990968971",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937925047458664449/1786469368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061314473768718337/LusnPfoj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 267,
+          "like_count": 926,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "WiaAir",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

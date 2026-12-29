@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2130598837060616302",
+    "created_at": "2026-12-09T13:30:13.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:30:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130656263503782306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2106450770854088704",
+          "start": 0,
+          "username": "neko_catgod667"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130656263503782306",
+    "in_reply_to_user_id": "2106450770854088704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130637029327376606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@neko_catgod667 母子od其利断金…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2130598837060616302",
+        "created_at": "2026-12-09T13:30:13.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:30:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130656263503782306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2106450770854088704",
+              "start": 0,
+              "username": "neko_catgod667"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130656263503782306",
+        "in_reply_to_user_id": "2106450770854088704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130637029327376606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@neko_catgod667 母子od其利断金…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106450770854088704",
+        "conversation_id": "2130598837060616302",
+        "created_at": "2026-12-09T12:13:47.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:13:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130637029327376606"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2046117898377379840",
+              "start": 0,
+              "username": "kawaii_imai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130637029327376606",
+        "in_reply_to_user_id": "2046117898377379840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130635096659296302",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kawaii_imai 尿在烘乾箱裡可怕啊。你直接讓他o加巴噴丁讓他劇烈鎮定"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130656263503782306",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 437,
+          "following_count": 446,
+          "like_count": 3529,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1119
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T18:30:16.000Z",
+        "description": "ikumi/泛性戀/好像是ISFP/記憶力差到極點/戒🩸成功/戒💊/表達能力是棍母所以經常胡言亂語\n我是外星人",
+        "id": "2106450770854088704",
+        "is_identity_verified": false,
+        "location": "✙天國✙",
+        "most_recent_tweet_id": "2130647347000684597",
+        "name": "kik0",
+        "pinned_tweet_id": "2130308586161246331",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106450770854088704/1791053236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 707,
+          "following_count": 275,
+          "like_count": 7175,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 929
+        },
+        "url": "",
+        "username": "neko_catgod667",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

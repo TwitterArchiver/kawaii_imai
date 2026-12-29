@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131022983682551808"
+      ],
+      "media_source_tweet_id": [
+        "2131022994214416551"
+      ]
+    },
+    "author_id": "2046117898377379840",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2131043323901264018",
+    "created_at": "2026-12-10T15:08:15.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T16:08:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131043323901264018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1920441675312173057",
+          "start": 3,
+          "username": "ddweed420"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mYKLXfOrG5",
+          "end": 121,
+          "expanded_url": "https://x.com/ddweed420/status/2131022994214416551/photo/1",
+          "media_key": "3_2131022983682551808",
+          "start": 98,
+          "url": "https://t.co/mYKLXfOrG5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131043323901264018",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131022983682551808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131022994214416551",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ddweed420: 🎄迪迪派送圣诞礼物咯🎁\n奖品：THC大麻软糖一份（9颗）\n参与条件：关注➕点赞➕评论➕转发\n开奖条件：满50评论即刻开奖\n包点为广州东莞深圳 不方便取包折现199r https://t.co/mYKLXfOrG5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 706,
+        "media_key": "3_2131022983682551808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLqHO6XcAAyk2r.jpg",
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131022983682551808"
+          ],
+          "media_source_tweet_id": [
+            "2131022994214416551"
+          ]
+        },
+        "author_id": "2046117898377379840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131043323901264018",
+        "created_at": "2026-12-10T15:08:15.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131043323901264018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1920441675312173057",
+              "start": 3,
+              "username": "ddweed420"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mYKLXfOrG5",
+              "end": 121,
+              "expanded_url": "https://x.com/ddweed420/status/2131022994214416551/photo/1",
+              "media_key": "3_2131022983682551808",
+              "start": 98,
+              "url": "https://t.co/mYKLXfOrG5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131043323901264018",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131022983682551808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131022994214416551",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ddweed420: 🎄迪迪派送圣诞礼物咯🎁\n奖品：THC大麻软糖一份（9颗）\n参与条件：关注➕点赞➕评论➕转发\n开奖条件：满50评论即刻开奖\n包点为广州东莞深圳 不方便取包折现199r https://t.co/mYKLXfOrG5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131022983682551808"
+          ]
+        },
+        "author_id": "1920441675312173057",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131022994214416551",
+        "created_at": "2026-12-10T13:47:28.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131022994214416551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mYKLXfOrG5",
+              "end": 106,
+              "expanded_url": "https://x.com/ddweed420/status/2131022994214416551/photo/1",
+              "media_key": "3_2131022983682551808",
+              "start": 83,
+              "url": "https://t.co/mYKLXfOrG5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131022994214416551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131022983682551808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1072,
+          "like_count": 62,
+          "quote_count": 1,
+          "reply_count": 54,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "🎄迪迪派送圣诞礼物咯🎁\n奖品：THC大麻软糖一份（9颗）\n参与条件：关注➕点赞➕评论➕转发\n开奖条件：满50评论即刻开奖\n包点为广州东莞深圳 不方便取包折现199r https://t.co/mYKLXfOrG5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131043323901264018",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 447,
+          "following_count": 455,
+          "like_count": 3579,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1144
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-08T11:32:49.000Z",
+        "description": "每個人身體裡都缺少THC 所以這個世界才那麼糟糕\n恋人@DDWEEDxxx\n⬇️TG联系请点击",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 27,
+                "username": "DDWEEDxxx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/DD420X",
+                "end": 23,
+                "expanded_url": "https://t.me/DD420X",
+                "start": 0,
+                "url": "https://t.co/jrSE7RYWEk"
+              }
+            ]
+          }
+        },
+        "id": "1920441675312173057",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131025314562072996",
+        "name": "迪迪weed（大麻）",
+        "pinned_tweet_id": "2127219153430028500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1920441675312173057/1794134667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079631240072998912/85et1SjZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2887,
+          "following_count": 25,
+          "like_count": 953,
+          "listed_count": 3,
+          "media_count": 45,
+          "tweet_count": 274
+        },
+        "url": "https://t.co/jrSE7RYWEk",
+        "username": "ddweed420",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

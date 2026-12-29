@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2124755849470210233",
+    "created_at": "2026-11-23T10:43:48.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:43:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124816177272861183"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1538535836148715520",
+          "start": 0,
+          "username": "jinghua77765851"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124816177272861183",
+    "in_reply_to_user_id": "1538535836148715520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124755849470210233",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jinghua77765851 蹲蹲！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1572,
+        "media_key": "3_2124755768318828544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXymHSUbIAAEJUb.jpg",
+        "width": 1648
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2124755791513321472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXymIoubAAA0oCO.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1120,
+        "media_key": "3_2124755834907541504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXymLKYaQAARkwq.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2124755849470210233",
+        "created_at": "2026-11-23T10:43:48.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:43:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124816177272861183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1538535836148715520",
+              "start": 0,
+              "username": "jinghua77765851"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124816177272861183",
+        "in_reply_to_user_id": "1538535836148715520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124755849470210233",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jinghua77765851 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124755768318828544",
+            "3_2124755791513321472",
+            "3_2124755834907541504"
+          ]
+        },
+        "author_id": "1538535836148715520",
+        "conversation_id": "2124755849470210233",
+        "created_at": "2026-11-23T06:44:05.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:44:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124755849470210233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DtT0H5wF6e",
+              "end": 101,
+              "expanded_url": "https://x.com/jinghua77765851/status/2124755849470210233/photo/1",
+              "media_key": "3_2124755768318828544",
+              "start": 78,
+              "url": "https://t.co/DtT0H5wF6e"
+            },
+            {
+              "display_url": "pic.x.com/DtT0H5wF6e",
+              "end": 101,
+              "expanded_url": "https://x.com/jinghua77765851/status/2124755849470210233/photo/2",
+              "media_key": "3_2124755791513321472",
+              "start": 78,
+              "url": "https://t.co/DtT0H5wF6e"
+            },
+            {
+              "display_url": "pic.x.com/DtT0H5wF6e",
+              "end": 101,
+              "expanded_url": "https://x.com/jinghua77765851/status/2124755849470210233/photo/3",
+              "media_key": "3_2124755834907541504",
+              "start": 78,
+              "url": "https://t.co/DtT0H5wF6e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124755849470210233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124755768318828544"
+          },
+          {
+            "media_key": "3_2124755791513321472"
+          },
+          {
+            "media_key": "3_2124755834907541504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 467,
+          "like_count": 37,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "【转抽/寻找同类】\n须知都在图上，主要目的是想吸引同类互fo，转赞评参与抽奖，24号九点开\n\n一等奖 一盒愈美 折现28\n二等奖一个10r\n三等奖三个5r https://t.co/DtT0H5wF6e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124816177272861183",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 411,
+          "following_count": 413,
+          "like_count": 3218,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 993
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T14:55:11.000Z",
+        "description": "20↑‖精神不安定🔪🩸💊‖防风铃🌸🫖\n互粉查成分回 喜歡聰明人‖",
+        "id": "1538535836148715520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124816173057585512",
+        "name": "少女子宫內見學",
+        "pinned_tweet_id": "1970351506923848033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538535836148715520/1774860415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103074741393522688/_ZZuJz9j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 271,
+          "like_count": 210,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "jinghua77765851",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

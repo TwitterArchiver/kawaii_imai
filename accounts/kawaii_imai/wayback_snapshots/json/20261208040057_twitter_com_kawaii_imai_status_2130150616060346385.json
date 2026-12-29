@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129931050998755329"
+      ],
+      "media_source_tweet_id": [
+        "2129931091868094527"
+      ]
+    },
+    "author_id": "2046117898377379840",
+    "conversation_id": "2130150616060346385",
+    "created_at": "2026-12-08T04:00:57.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T05:00:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130150616060346385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1819736456635809793",
+          "start": 3,
+          "username": "Kilo_f0x0828"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4Fkw15ozCT",
+          "end": 109,
+          "expanded_url": "https://x.com/Kilo_f0x0828/status/2129931091868094527/photo/1",
+          "media_key": "3_2129931050998755329",
+          "start": 86,
+          "url": "https://t.co/4Fkw15ozCT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130150616060346385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129931050998755329"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129931091868094527",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kilo_f0x0828: 300粉了想开一个小小的粉福🥺\n奶茶×2 折现15r\n5.2×3\n现关也可以 转发点赞评论即可\n同风格可私我互fo互转🎀\n12.16开 https://t.co/4Fkw15ozCT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129931050998755329",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY8JAYra8AEqnjB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129931050998755329"
+          ],
+          "media_source_tweet_id": [
+            "2129931091868094527"
+          ]
+        },
+        "author_id": "2046117898377379840",
+        "conversation_id": "2130150616060346385",
+        "created_at": "2026-12-08T04:00:57.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130150616060346385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1819736456635809793",
+              "start": 3,
+              "username": "Kilo_f0x0828"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4Fkw15ozCT",
+              "end": 109,
+              "expanded_url": "https://x.com/Kilo_f0x0828/status/2129931091868094527/photo/1",
+              "media_key": "3_2129931050998755329",
+              "start": 86,
+              "url": "https://t.co/4Fkw15ozCT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130150616060346385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129931050998755329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129931091868094527",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kilo_f0x0828: 300粉了想开一个小小的粉福🥺\n奶茶×2 折现15r\n5.2×3\n现关也可以 转发点赞评论即可\n同风格可私我互fo互转🎀\n12.16开 https://t.co/4Fkw15ozCT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129931050998755329"
+          ]
+        },
+        "author_id": "1819736456635809793",
+        "conversation_id": "2129931091868094527",
+        "created_at": "2026-12-07T13:28:39.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T14:28:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129931091868094527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4Fkw15ozCT",
+              "end": 91,
+              "expanded_url": "https://x.com/Kilo_f0x0828/status/2129931091868094527/photo/1",
+              "media_key": "3_2129931050998755329",
+              "start": 68,
+              "url": "https://t.co/4Fkw15ozCT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129931091868094527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129931050998755329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1570,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "300粉了想开一个小小的粉福🥺\n奶茶×2 折现15r\n5.2×3\n现关也可以 转发点赞评论即可\n同风格可私我互fo互转🎀\n12.16开 https://t.co/4Fkw15ozCT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130150616060346385",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 437,
+          "following_count": 442,
+          "like_count": 3482,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1106
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-03T14:06:03.000Z",
+        "description": "†˚ʚフォロー感謝ですɞ˚†⠀\n🚪52 欢迎互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/kilo_f0x0828",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/kilo_f0x0828",
+                "start": 0,
+                "url": "https://t.co/yS8US4Myha"
+              }
+            ]
+          }
+        },
+        "id": "1819736456635809793",
+        "is_identity_verified": false,
+        "location": "低浮上 中國人🐼",
+        "most_recent_tweet_id": "2130131260198793562",
+        "name": "きつね",
+        "pinned_tweet_id": "2029205064896987617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819736456635809793/1771656371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025099669857337348/HQTF7KkS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 66,
+          "like_count": 506,
+          "listed_count": 2,
+          "media_count": 47,
+          "tweet_count": 160
+        },
+        "url": "https://t.co/yS8US4Myha",
+        "username": "Kilo_f0x0828",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

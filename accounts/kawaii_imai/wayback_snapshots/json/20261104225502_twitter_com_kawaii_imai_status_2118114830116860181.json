@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2118037562216632792",
+    "created_at": "2026-11-04T22:55:02.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T23:55:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118114830116860181"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "84137423",
+          "start": 0,
+          "username": "tindagui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118114830116860181",
+    "in_reply_to_user_id": "84137423",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118037562216632792",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tindagui 蹲蹲！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2118037562216632792",
+        "created_at": "2026-11-04T22:55:02.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118114830116860181"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "84137423",
+              "start": 0,
+              "username": "tindagui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118114830116860181",
+        "in_reply_to_user_id": "84137423",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118037562216632792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tindagui 蹲蹲！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "84137423",
+        "conversation_id": "2118037562216632792",
+        "created_at": "2026-11-04T17:48:00.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118037562216632792"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118037562216632792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 488,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "150fo抽奖关评就可以\n一等奖20*1\n二等奖10*2\n三等奖5.2*3\n8号开"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118114830116860181",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 353,
+          "following_count": 375,
+          "like_count": 2719,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 831
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-21T19:07:43.000Z",
+        "description": "💊\n没有回fo请私信\n喜欢塔菲自行避雷~\n如果冒犯到你请告诉我删掉那条推文",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tindagui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tindagui",
+                "start": 0,
+                "url": "https://t.co/NeSwQIgt5a"
+              }
+            ]
+          }
+        },
+        "id": "84137423",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118075194782933454",
+        "name": "我的悲傷是水做的",
+        "pinned_tweet_id": "2111840783846552066",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 266,
+          "like_count": 294,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 772
+        },
+        "url": "https://t.co/NeSwQIgt5a",
+        "username": "tindagui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2130981665086304390",
+    "created_at": "2026-12-10T13:27:25.000Z",
+    "display_text_range": [
+      16,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:27:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131017947179254178"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "461555773",
+          "start": 0,
+          "username": "MikanTsumiki99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131017947179254178",
+    "in_reply_to_user_id": "461555773",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130981665086304390",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MikanTsumiki99 蹲蹲！这可乐看上去好牛逼，是注射的吗？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1058,
+        "media_key": "3_2130980391762984960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLDYDpbAAAUiec.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2130981225959759872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLEInRboAA3qK_.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2130981481187254272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLEXeEaIAAuz7X.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2130981665086304390",
+        "created_at": "2026-12-10T13:27:25.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:27:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131017947179254178"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "461555773",
+              "start": 0,
+              "username": "MikanTsumiki99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131017947179254178",
+        "in_reply_to_user_id": "461555773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130981665086304390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MikanTsumiki99 蹲蹲！这可乐看上去好牛逼，是注射的吗？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130980391762984960",
+            "3_2130981225959759872",
+            "3_2130981481187254272"
+          ]
+        },
+        "author_id": "461555773",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2130981665086304390",
+        "created_at": "2026-12-10T11:03:15.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130981665086304390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+kgmev3ELKWEzY…",
+              "end": 103,
+              "expanded_url": "https://t.me/+kgmev3ELKWEzYTMx",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2130978782513377280/kL2qFgxu?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130978782513377280/kL2qFgxu?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 80,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+kgmev3ELKWEzYTMx",
+              "url": "https://t.co/mQ1F2jM9md"
+            },
+            {
+              "display_url": "pic.x.com/5Hl89GWve3",
+              "end": 127,
+              "expanded_url": "https://x.com/MikanTsumiki99/status/2130981665086304390/photo/1",
+              "media_key": "3_2130980391762984960",
+              "start": 104,
+              "url": "https://t.co/5Hl89GWve3"
+            },
+            {
+              "display_url": "pic.x.com/5Hl89GWve3",
+              "end": 127,
+              "expanded_url": "https://x.com/MikanTsumiki99/status/2130981665086304390/photo/2",
+              "media_key": "3_2130981225959759872",
+              "start": 104,
+              "url": "https://t.co/5Hl89GWve3"
+            },
+            {
+              "display_url": "pic.x.com/5Hl89GWve3",
+              "end": 127,
+              "expanded_url": "https://x.com/MikanTsumiki99/status/2130981665086304390/photo/3",
+              "media_key": "3_2130981481187254272",
+              "start": 104,
+              "url": "https://t.co/5Hl89GWve3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130981665086304390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130980391762984960"
+          },
+          {
+            "media_key": "3_2130981225959759872"
+          },
+          {
+            "media_key": "3_2130981481187254272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 795,
+          "like_count": 25,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "RC\n在本消息转发评论加关注可参与抽奖！\n一等奖cola3瓶/pr原粉20g\n二等奖cola2瓶/pr原粉10g\n三等奖cola1瓶/pr原粉5g\n欢迎进群🎉\nhttps://t.co/mQ1F2jM9md https://t.co/5Hl89GWve3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131017947179254178",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 445,
+          "following_count": 453,
+          "like_count": 3570,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1141
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-11T22:52:41.000Z",
+        "description": "一个一般路过\n出售冷门rc新型rc‍🩹\nhttps://t.co/TLfYTXFSVB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+kgmev3ELKWEzY…",
+                "end": 43,
+                "expanded_url": "https://t.me/+kgmev3ELKWEzYTMx",
+                "start": 20,
+                "url": "https://t.co/TLfYTXFSVB"
+              }
+            ]
+          }
+        },
+        "id": "461555773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130981665086304390",
+        "name": "罪木实验室",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/461555773/1796900534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 2,
+          "like_count": 43,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "MikanTsumiki99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

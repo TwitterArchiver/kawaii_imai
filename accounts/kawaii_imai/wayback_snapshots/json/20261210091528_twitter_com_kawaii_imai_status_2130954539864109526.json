@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2130917792132247832",
+    "created_at": "2026-12-10T09:15:28.000Z",
+    "display_text_range": [
+      13,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T10:15:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130954539864109526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2130655736757981184",
+          "start": 0,
+          "username": "akenoichiji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130954539864109526",
+    "in_reply_to_user_id": "2130655736757981184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130917792132247832",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@akenoichiji 港美！！我还没吃过呢🤤我要🤤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2130917792132247832",
+        "created_at": "2026-12-10T09:15:28.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130954539864109526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2130655736757981184",
+              "start": 0,
+              "username": "akenoichiji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130954539864109526",
+        "in_reply_to_user_id": "2130655736757981184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130917792132247832",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@akenoichiji 港美！！我还没吃过呢🤤我要🤤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2130655736757981184",
+        "card_uri": "https://t.co/l4tOK6VLS0",
+        "conversation_id": "2130917792132247832",
+        "created_at": "2026-12-10T06:49:26.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:49:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130917792132247832"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 145,
+              "start": 142,
+              "tag": "抽奖"
+            },
+            {
+              "end": 149,
+              "start": 146,
+              "tag": "手作"
+            }
+          ],
+          "urls": [
+            {
+              "description": "You can view and join @hotaru_shop right away.",
+              "display_url": "t.me/hotaru_shop",
+              "end": 141,
+              "expanded_url": "https://t.me/hotaru_shop",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2129976178463412224/YnY725-X?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129976178463412224/YnY725-X?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 118,
+              "status": 200,
+              "title": "蛍的小店",
+              "unwound_url": "https://t.me/hotaru_shop",
+              "url": "https://t.co/l4tOK6VLS0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130917792132247832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 959,
+          "like_count": 37,
+          "quote_count": 1,
+          "reply_count": 26,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "🎉 庆祝蛍的小店收到第一批客人反馈，来抽奖啦 💛\n\n感谢大家喜欢我的手作！\n🎁 奖品：【10t港美】×【5】位\n✨ 参与：关注 + 转推 + 点赞，评论留句话即可\n⏰ 开奖：【12/13  20：00】评论区公布\n\n小店返图看这里 👉 https://t.co/l4tOK6VLS0\n#抽奖 #手作"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130954539864109526",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 448,
+          "like_count": 3550,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 1131
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-09T13:31:50.000Z",
+        "description": "小店：https://t.co/LyW32DCutI\n✈️小店:https://t.co/DD7jD6vvds\n由于推特上有贱人举报，需要咨询更多请私信我！\n我所爱的人：@nhzzer_02",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 85,
+                "username": "nhzzer_02"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "hotaru-shop.pages.dev",
+                "end": 26,
+                "expanded_url": "https://hotaru-shop.pages.dev/",
+                "start": 3,
+                "url": "https://t.co/LyW32DCutI"
+              },
+              {
+                "display_url": "t.me/hotaru_shop",
+                "end": 55,
+                "expanded_url": "http://t.me/hotaru_shop",
+                "start": 32,
+                "url": "https://t.co/DD7jD6vvds"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hotaru-shop.pages.dev",
+                "end": 23,
+                "expanded_url": "https://hotaru-shop.pages.dev/",
+                "start": 0,
+                "url": "https://t.co/LyW32DD2jg"
+              }
+            ]
+          }
+        },
+        "id": "2130655736757981184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130949141648044392",
+        "name": "蛍_ヨホタル💊（卖药版）4.0",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130947958640365569/dtBr2cTp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 37,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 33
+        },
+        "url": "https://t.co/LyW32DD2jg",
+        "username": "akenoichiji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

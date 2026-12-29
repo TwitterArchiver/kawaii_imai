@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2046117898377379840",
+    "conversation_id": "2118950874999304540",
+    "created_at": "2026-11-07T13:17:37.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:17:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119056681267302683"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1867963787980177408",
+          "start": 0,
+          "username": "Persisting97748"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119056681267302683",
+    "in_reply_to_user_id": "1867963787980177408",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118950874999304540",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Persisting97748 蹲蹲~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2118950860143349760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgGlKNaUAA39vt.jpg",
+        "width": 2376
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046117898377379840",
+        "conversation_id": "2118950874999304540",
+        "created_at": "2026-11-07T13:17:37.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:17:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119056681267302683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1867963787980177408",
+              "start": 0,
+              "username": "Persisting97748"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119056681267302683",
+        "in_reply_to_user_id": "1867963787980177408",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118950874999304540",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Persisting97748 蹲蹲~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118950860143349760"
+          ]
+        },
+        "author_id": "1867963787980177408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118950874999304540",
+        "created_at": "2026-11-07T06:17:11.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T07:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118950874999304540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ApPZjuLRif",
+              "end": 103,
+              "expanded_url": "https://x.com/Persisting97748/status/2118950874999304540/photo/1",
+              "media_key": "3_2118950860143349760",
+              "start": 80,
+              "url": "https://t.co/ApPZjuLRif"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118950874999304540",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118950860143349760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2145,
+          "like_count": 92,
+          "quote_count": 0,
+          "reply_count": 75,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "为了祝贺我抽到塔子姐，我直接设置一个抽奖\n一等奖1个，一盒国补，可折30r\n二等奖2个，15r\n三等奖3个，10r\n关注我外加在此评论区内评论即可，下周日开奖 https://t.co/ApPZjuLRif"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119056681267302683",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 358,
+          "following_count": 382,
+          "like_count": 2781,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 850
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-14T16:04:16.000Z",
+        "description": "出厂日期保密   hrt：2025/7/15（不确定，应该要更早）\n不🔪手（？）不od（？）   心理目前算是（？？？？？）\n可以贴贴（贴贴好耶）\n喜欢玩瓦/农/舟，偶尔玩三角洲   喜欢听术\n同类关注大概率会回关的，看到就回=w=\n最好的妹妹@_woshiemmm_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 122,
+                "username": "_woshiemmm_"
+              }
+            ]
+          }
+        },
+        "id": "1867963787980177408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118950874999304540",
+        "name": "浅海天际🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2117604390135902541",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867963787980177408/1740927252",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112157148579078144/PW4ghVJw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 567,
+          "following_count": 529,
+          "like_count": 9384,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 568
+        },
+        "url": "",
+        "username": "Persisting97748",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
