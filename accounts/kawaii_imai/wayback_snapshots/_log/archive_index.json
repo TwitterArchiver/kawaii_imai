@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T21:32:33",
+  "last_updated": "2026-12-29T21:34:29",
   "html": {
     "https://web.archive.org/web/20260421053605if_/https://twitter.com/kawaii_imai/status/2046462957903827084": {
       "status": "done",
@@ -8856,9 +8856,9 @@
         "20260506025435_twitter_com_kawaii_imai_status_2051858133946126798.json",
         "20260506025437_twitter_com_kawaii_imai_status_2051858143198720116.json"
       ],
-      "last_updated": "2026-12-09T00:50:59",
+      "last_updated": "2026-12-29T21:33:05",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260506025437if_/https://pbs.twimg.com/profile_images/2051682089570033664/vi9Qt5M2_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2049376709401841665/1z8Fy-mI_normal.jpg": {
       "status": "done",
@@ -8951,9 +8951,9 @@
       "referenced_by": [
         "20260512085347_twitter_com_kawaii_imai_status_2054122858662793367.json"
       ],
-      "last_updated": "2026-12-09T00:51:01",
+      "last_updated": "2026-12-29T21:33:07",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260512085347if_/https://pbs.twimg.com/profile_images/2049330433830096896/7gWHHcgQ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2050705580327587841/0FGws5YT_normal.jpg": {
       "status": "done",
@@ -9010,9 +9010,9 @@
       "referenced_by": [
         "20260514025348_twitter_com_kawaii_imai_status_2054757041902891172.json"
       ],
-      "last_updated": "2026-12-09T00:51:03",
+      "last_updated": "2026-12-29T21:33:09",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260514025348if_/https://pbs.twimg.com/profile_images/2054048882070540288/CKTsT1-__normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2045101732326436864/AAWpmd-v_normal.jpg": {
       "status": "done",
@@ -9077,9 +9077,9 @@
       "referenced_by": [
         "20260520143421_twitter_com_kawaii_imai_status_2057107666963763525.json"
       ],
-      "last_updated": "2026-12-09T00:51:05",
+      "last_updated": "2026-12-29T21:33:12",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260520143421if_/https://pbs.twimg.com/profile_images/2056976050593398784/OgF3rh_Z_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2056179460823805952/Dg0JD-QG_normal.jpg": {
       "status": "done",
@@ -9598,9 +9598,9 @@
       "referenced_by": [
         "20260610113314_twitter_com_kawaii_imai_status_2064672231146553636.json"
       ],
-      "last_updated": "2026-12-09T00:51:07",
+      "last_updated": "2026-12-29T21:33:14",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260610113314if_/https://pbs.twimg.com/profile_images/2057483065837207552/9bYYyodb_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2055989447267864576/Zi8zfiOS_normal.jpg": {
       "status": "done",
@@ -9701,9 +9701,9 @@
       "referenced_by": [
         "20260704081914_twitter_com_kawaii_imai_status_2073320718516056193.json"
       ],
-      "last_updated": "2026-12-09T00:51:10",
+      "last_updated": "2026-12-29T21:33:16",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260704081914if_/https://pbs.twimg.com/profile_images/2071191765596655617/WTgHNiQJ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 12
+      "miss_count": 14
     },
     "https://pbs.twimg.com/profile_images/2057744621166628864/0Fz6K0Ld_normal.jpg": {
       "status": "done",
@@ -9930,9 +9930,9 @@
       "referenced_by": [
         "20260815042137_twitter_com_kawaii_imai_status_2088481212310729128.json"
       ],
-      "last_updated": "2026-12-09T00:51:12",
+      "last_updated": "2026-12-29T21:33:18",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815042137if_/https://pbs.twimg.com/profile_images/2087266012181716992/dbXzcpoY_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 8
+      "miss_count": 10
     },
     "https://pbs.twimg.com/profile_images/2087827186980192256/UW4_8d0Z_normal.jpg": {
       "status": "done",
@@ -10039,18 +10039,18 @@
       "referenced_by": [
         "20260828151926_twitter_com_kawaii_imai_status_2093357797547372565.json"
       ],
-      "last_updated": "2026-12-09T00:51:15",
+      "last_updated": "2026-12-29T21:33:20",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260828151926if_/https://pbs.twimg.com/profile_images/2093215163830943744/cVhNpvOd_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 6
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2093327055480066048/T-xNsgfd_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260828151926_twitter_com_kawaii_imai_status_2093357797547372565.json"
       ],
-      "last_updated": "2026-12-09T00:51:17",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260828151926if_/https://pbs.twimg.com/profile_images/2093327055480066048/T-xNsgfd_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 6
+      "last_updated": "2026-12-29T21:32:55",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260828151926if_/https://pbs.twimg.com/profile_images/2093327055480066048/T-xNsgfd_normal.jpg",
+      "miss_count": 7
     },
     "https://pbs.twimg.com/profile_images/2043538335155859456/EL2nafA__normal.jpg": {
       "status": "done",
@@ -10104,9 +10104,9 @@
         "20260903105234_twitter_com_kawaii_imai_status_2095464965167780316.json",
         "20260908123157_twitter_com_kawaii_imai_status_2097301916946706672.json"
       ],
-      "last_updated": "2026-12-09T00:51:19",
+      "last_updated": "2026-12-29T21:33:23",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260908123157if_/https://pbs.twimg.com/profile_images/2093963390620487680/sATuTGb4_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 6
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2086057976742174721/1VjN5tRK_normal.jpg": {
       "status": "done",
@@ -10127,9 +10127,9 @@
       "referenced_by": [
         "20260906141645_twitter_com_kawaii_imai_status_2096603515498148321.json"
       ],
-      "last_updated": "2026-12-09T00:51:22",
+      "last_updated": "2026-12-29T21:33:25",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260906141645if_/https://pbs.twimg.com/profile_images/2093692462548017152/qwl-pLpS_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 6
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2096133483160797185/SiKhlWRi_normal.jpg": {
       "status": "done",
@@ -10372,9 +10372,9 @@
       "referenced_by": [
         "20261001120917_twitter_com_kawaii_imai_status_2105631134533189760.json"
       ],
-      "last_updated": "2026-12-09T00:51:24",
+      "last_updated": "2026-12-29T21:33:27",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261001120917if_/https://pbs.twimg.com/profile_images/2105253440796360704/Srmr7ow9_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 4
+      "miss_count": 6
     },
     "https://pbs.twimg.com/profile_images/2105360733437644800/BeubCY1O_normal.jpg": {
       "status": "done",
@@ -10521,39 +10521,44 @@
       "last_updated": "2026-10-09T19:29:09"
     },
     "https://pbs.twimg.com/profile_images/1966110608635420672/Q1lrFIW2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007124526_twitter_com_kawaii_imai_status_2107814557662290226.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007124526_twitter_com_kawaii_imai_status_2107814557662290226.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2027423783368511488/BkyHZST5_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261008045410_twitter_com_kawaii_imai_status_2108058345345351857.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2027736451795083264/ZcI3Uul7_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261009042549_twitter_com_kawaii_imai_status_2108413600117440699.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2108923014373060608/baCTG74D_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011085204_twitter_com_kawaii_imai_status_2109205379385360488.json",
         "20261011085207_twitter_com_kawaii_imai_status_2109205393801101767.json",
         "20261011085222_twitter_com_kawaii_imai_status_2109205456485003532.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011085304_twitter_com_kawaii_imai_status_2109205632889008165.json",
         "20261013120151_twitter_com_kawaii_imai_status_2109977916855799948.json",
@@ -10562,991 +10567,1198 @@
         "20261109081721_twitter_com_kawaii_imai_status_2119705890005881023.json",
         "20261130142121_twitter_com_kawaii_imai_status_2127407638677967250.json",
         "20261130142132_twitter_com_kawaii_imai_status_2127407685478047766.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2107339842220875776/Vud6uzNW_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011085412_twitter_com_kawaii_imai_status_2109205919309631885.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2094487354555641856/Qm4ao7MK_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011085438_twitter_com_kawaii_imai_status_2109206024305688892.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2062789350874890240/plgLA5bj_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011085643_twitter_com_kawaii_imai_status_2109206550745387045.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261013035701_twitter_com_kawaii_imai_status_2109855904699203913.json",
         "20261013035706_twitter_com_kawaii_imai_status_2109855925528068367.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261014084025_twitter_com_kawaii_imai_status_2110289612036005944.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2093757224720207872/B4Z4BR0U_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261015083815_twitter_com_kawaii_imai_status_2110651455413842064.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2088471262914064384/-Hi973kG_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261017072558_twitter_com_kawaii_imai_status_2111358038724722925.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261018095545_twitter_com_kawaii_imai_status_2111758122239119381.json",
         "20261018095611_twitter_com_kawaii_imai_status_2111758231173574714.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261018150707_twitter_com_kawaii_imai_status_2111836480075391072.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:53"
     },
     "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261018225703_twitter_com_kawaii_imai_status_2111954743534961006.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261019141840_twitter_com_kawaii_imai_status_2112186676030431722.json",
         "20261019141844_twitter_com_kawaii_imai_status_2112186691045966077.json",
         "20261029102244_twitter_com_kawaii_imai_status_2115751180114735464.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2106766469271007232/prV2ZKK7_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020105552_twitter_com_kawaii_imai_status_2112498025365160260.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020123607_twitter_com_kawaii_imai_status_2112523256725143814.json",
         "20261020123613_twitter_com_kawaii_imai_status_2112523279110119642.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020123651_twitter_com_kawaii_imai_status_2112523438556619079.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/1805978249018920960/rE6iae4O_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020123750_twitter_com_kawaii_imai_status_2112523687044026436.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2112182610696994816/_7d3ygVv_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261020123833_twitter_com_kawaii_imai_status_2112523869177389097.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:30",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261020123833if_/https://pbs.twimg.com/profile_images/2112182610696994816/_7d3ygVv_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2112275800900956160/yV8dGfEl_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261020124119_twitter_com_kawaii_imai_status_2112524561904529480.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261022111255_twitter_com_kawaii_imai_status_2113227093656134127.json",
         "20261024040037_twitter_com_kawaii_imai_status_2113843075504349279.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2113256736190795776/BghuWcdd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261022225109_twitter_com_kawaii_imai_status_2113402810876531023.json",
         "20261022225121_twitter_com_kawaii_imai_status_2113402858137940257.json",
         "20261031142609_twitter_com_kawaii_imai_status_2116537213722972538.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2112250821526392832/ARiIUzCa_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023031211_twitter_com_kawaii_imai_status_2113468501323284495.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2105931955376365568/q1KRUYXZ_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261023130812_twitter_com_kawaii_imai_status_2113618490829820394.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:32",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261023130812if_/https://pbs.twimg.com/profile_images/2105931955376365568/q1KRUYXZ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261023130835_twitter_com_kawaii_imai_status_2113618587428729003.json",
         "20261024132000_twitter_com_kawaii_imai_status_2113983849957122193.json",
         "20261024132010_twitter_com_kawaii_imai_status_2113983892315365715.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:34",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261024132010if_/https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2090457062434045952/7KtuowDe_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023131326_twitter_com_kawaii_imai_status_2113619811901263993.json",
         "20261023131331_twitter_com_kawaii_imai_status_2113619832042316185.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2112136248072744960/zM0u3oEn_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261023131405_twitter_com_kawaii_imai_status_2113619974141202626.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2052323306418626566/s5rMwD5k_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261025140318_twitter_com_kawaii_imai_status_2114357133483671557.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2092519007610118145/cevOQhIq_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261025150518_twitter_com_kawaii_imai_status_2114372736881676667.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261025225829_twitter_com_kawaii_imai_status_2114491820046704844.json",
         "20261028131733_twitter_com_kawaii_imai_status_2115432786966585696.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261026085302_twitter_com_kawaii_imai_status_2114641442849309021.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:36",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261026085302if_/https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261026085644_twitter_com_kawaii_imai_status_2114642373007569349.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261029043118_twitter_com_kawaii_imai_status_2115662736822767952.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2115147030138081280/UBp8mLoN_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261029043205_twitter_com_kawaii_imai_status_2115662935918067895.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:39",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261029043205if_/https://pbs.twimg.com/profile_images/2115147030138081280/UBp8mLoN_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261030103218_twitter_com_kawaii_imai_status_2116115975057866810.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:54"
     },
     "https://pbs.twimg.com/profile_images/2096494892021342208/5E5RXuyK_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261030103252_twitter_com_kawaii_imai_status_2116116118809227340.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2113566298957590528/4bsId35-_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261031001109_twitter_com_kawaii_imai_status_2116322044325597633.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:41",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261031001109if_/https://pbs.twimg.com/profile_images/2113566298957590528/4bsId35-_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261031001109_twitter_com_kawaii_imai_status_2116322044325597633.json",
         "20261204125402_twitter_com_kawaii_imai_status_2128835220015284366.json",
         "20261205055221_twitter_com_kawaii_imai_status_2129091485085872607.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261031142609_twitter_com_kawaii_imai_status_2116537213722972538.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2117258382352805888/vc2d-Rzo_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261102145502_twitter_com_kawaii_imai_status_2117269257214193873.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2054977057608900608/_nnDw_2u_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261103033632_twitter_com_kawaii_imai_status_2117460893835653484.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261103033757_twitter_com_kawaii_imai_status_2117461250770948329.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:45",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261103033757if_/https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261104225502_twitter_com_kawaii_imai_status_2118114830116860181.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:48",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261104225502if_/https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2112565912935022592/56MVx8wl_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261105114118_twitter_com_kawaii_imai_status_2118307667714494486.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:50",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261105114118if_/https://pbs.twimg.com/profile_images/2112565912935022592/56MVx8wl_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261105124404_twitter_com_kawaii_imai_status_2118323460397281388.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:55"
     },
     "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261107115255_twitter_com_kawaii_imai_status_2119035365764005980.json",
         "20261107115257_twitter_com_kawaii_imai_status_2119035375075447284.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2112773997029163008/CL-hVjX3_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261107131625_twitter_com_kawaii_imai_status_2119056378614645230.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2112157148579078144/PW4ghVJw_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261107131737_twitter_com_kawaii_imai_status_2119056681267302683.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2090844741244219392/cyDCWA5O_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261108095949_twitter_com_kawaii_imai_status_2119369291023913346.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:53",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261108095949if_/https://pbs.twimg.com/profile_images/2090844741244219392/cyDCWA5O_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2117658141861261312/KKfrDwky_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261108135810_twitter_com_kawaii_imai_status_2119429272003854454.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/1430118149144256514/mhYnEPWN_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261109052329_twitter_com_kawaii_imai_status_2119662136314212647.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261109081756_twitter_com_kawaii_imai_status_2119706037284753836.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2074830605200535552/6F__D4nd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261109093306_twitter_com_kawaii_imai_status_2119724954262667493.json",
         "20261109093311_twitter_com_kawaii_imai_status_2119724973829099877.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2082996942142124032/lmE6GTPo_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261109145753_twitter_com_kawaii_imai_status_2119806690304704583.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:55",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261109145753if_/https://pbs.twimg.com/profile_images/2082996942142124032/lmE6GTPo_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2119280980615942144/bIuBvCu-_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261109150436_twitter_com_kawaii_imai_status_2119808378801426661.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2119506258239909888/XY2zQth5_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261110113711_twitter_com_kawaii_imai_status_2120118570004967847.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:57",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261110113711if_/https://pbs.twimg.com/profile_images/2119506258239909888/XY2zQth5_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261110113711_twitter_com_kawaii_imai_status_2120118570004967847.json",
         "20261201070324_twitter_com_kawaii_imai_status_2127659813354250732.json",
         "20261209120606_twitter_com_kawaii_imai_status_2130635096659296302.json",
         "20261209133013_twitter_com_kawaii_imai_status_2130656263503782306.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2105617075486244864/W-nsm9TP_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261110141549_twitter_com_kawaii_imai_status_2120158491453345936.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2120076308491403264/XSk1aeFZ_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261111075150_twitter_com_kawaii_imai_status_2120424246648373273.json",
         "20261111075154_twitter_com_kawaii_imai_status_2120424260946849978.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:33:59",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261111075154if_/https://pbs.twimg.com/profile_images/2120076308491403264/XSk1aeFZ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2112152161903939584/nwiCdAMZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261111130448_twitter_com_kawaii_imai_status_2120503007884538348.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/1670863898789183488/e4y2kWmI_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261111231129_twitter_com_kawaii_imai_status_2120655684824093075.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2103064899911897089/S2d4YqfG_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261112140145_twitter_com_kawaii_imai_status_2120879727607251125.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2110612481085521920/L1JNkMl5_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261113145359_twitter_com_kawaii_imai_status_2121255258911592787.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:01",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261113145359if_/https://pbs.twimg.com/profile_images/2110612481085521920/L1JNkMl5_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2120656456387375104/yXrGva3u_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261114034116_twitter_com_kawaii_imai_status_2121448351678021651.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2033628124311916546/g9IIycrJ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261114071732_twitter_com_kawaii_imai_status_2121502778959016070.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:56"
     },
     "https://pbs.twimg.com/profile_images/2113669324183592960/UNL5zhO__normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261114115428_twitter_com_kawaii_imai_status_2121572470268592541.json",
         "20261114115441_twitter_com_kawaii_imai_status_2121572525910131032.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:03",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114115441if_/https://pbs.twimg.com/profile_images/2113669324183592960/UNL5zhO__normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png": {
-      "status": "unknown",
+      "status": "failed_all",
       "referenced_by": [
         "20261114115441_twitter_com_kawaii_imai_status_2121572525910131032.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59",
+      "last_reason": "无法识别 profile pid",
+      "miss_count": 1
     },
     "https://pbs.twimg.com/profile_images/2120247186189684736/N34paIDU_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261114115604_twitter_com_kawaii_imai_status_2121572871046889513.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:05",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114115604if_/https://pbs.twimg.com/profile_images/2120247186189684736/N34paIDU_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2098003480896274432/fy57aJhr_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261115091029_twitter_com_kawaii_imai_status_2121893589127229893.json",
         "20261201003935_twitter_com_kawaii_imai_status_2127563224795275290.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2107076772206706688/OtM9kfad_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261115091759_twitter_com_kawaii_imai_status_2121895477868396655.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2121862912495251456/IWczyjqQ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261115150109_twitter_com_kawaii_imai_status_2121981838063464623.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2065994757302566912/A2aCzvVM_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261117112724_twitter_com_kawaii_imai_status_2122652823846518923.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2122771441485799424/HrGZ4uOP_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261118091115_twitter_com_kawaii_imai_status_2122980945204842564.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2085524430042562560/oU-4jjT9_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261118091214_twitter_com_kawaii_imai_status_2122981194262573264.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2122650964327022592/2tzXbfGY_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261118091429_twitter_com_kawaii_imai_status_2122981758836826557.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:08",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261118091429if_/https://pbs.twimg.com/profile_images/2122650964327022592/2tzXbfGY_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2116986758726574080/cJEFq3vO_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261118125007_twitter_com_kawaii_imai_status_2123036027657060711.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261118151954_twitter_com_kawaii_imai_status_2123073722626245092.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2065809194167808000/omfQQ_mB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261119150833_twitter_com_kawaii_imai_status_2123433252195299333.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261122055657_twitter_com_kawaii_imai_status_2124381600179982717.json",
         "20261123123127_twitter_com_kawaii_imai_status_2124843269733728753.json",
         "20261211092400_twitter_com_kawaii_imai_status_2131319078149312939.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2121314997473312768/X2u6zCfC_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261122134609_twitter_com_kawaii_imai_status_2124499677819342865.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261122134626_twitter_com_kawaii_imai_status_2124499749223223651.json",
         "20261122134629_twitter_com_kawaii_imai_status_2124499763731325323.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:08",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261122134629if_/https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 1
     },
     "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261122135808_twitter_com_kawaii_imai_status_2124502695440740724.json",
         "20261124224432_twitter_com_kawaii_imai_status_2125359945407516932.json",
         "20261204125402_twitter_com_kawaii_imai_status_2128835220015284366.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2061314473768718337/LusnPfoj_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261123032143_twitter_com_kawaii_imai_status_2124704925301256586.json",
         "20261123032148_twitter_com_kawaii_imai_status_2124704942485389738.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261123032233_twitter_com_kawaii_imai_status_2124705131858178294.json",
         "20261123032237_twitter_com_kawaii_imai_status_2124705148220178777.json",
         "20261125134635_twitter_com_kawaii_imai_status_2125586953546702884.json",
         "20261125134639_twitter_com_kawaii_imai_status_2125586970466541924.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2103074741393522688/_ZZuJz9j_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261123104344_twitter_com_kawaii_imai_status_2124816162332827846.json",
         "20261123104348_twitter_com_kawaii_imai_status_2124816177272861183.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:11",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261123104348if_/https://pbs.twimg.com/profile_images/2103074741393522688/_ZZuJz9j_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2120326303694102528/WPjb5a9f_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261123104430_twitter_com_kawaii_imai_status_2124816352443830597.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2124693345658417152/KnVEBIzc_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261124095926_twitter_com_kawaii_imai_status_2125167400522047510.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2124337217296601088/FDeMyHTv_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261124100022_twitter_com_kawaii_imai_status_2125167635763785744.json",
         "20261124133026_twitter_com_kawaii_imai_status_2125220499529871687.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261124131430_twitter_com_kawaii_imai_status_2125216489691402363.json",
         "20261210112230_twitter_com_kawaii_imai_status_2130986511684550832.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2119519489448693760/fvUsFF7M_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261124224600_twitter_com_kawaii_imai_status_2125360312954368131.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2096171565784432640/MUihhXhm_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261124224628_twitter_com_kawaii_imai_status_2125360430298394651.json",
         "20261210085313_twitter_com_kawaii_imai_status_2130948939998482472.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261125091639_twitter_com_kawaii_imai_status_2125519022582284386.json",
         "20261125091716_twitter_com_kawaii_imai_status_2125519177486364938.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2030486219906506752/Z3cq9R6F_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261125230245_twitter_com_kawaii_imai_status_2125726916745515409.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2122608893045956608/4F2zyCWd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261126085644_twitter_com_kawaii_imai_status_2125876395612184873.json",
         "20261126085648_twitter_com_kawaii_imai_status_2125876412745916639.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2101185829557387265/vie7LRBG_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261126150122_twitter_com_kawaii_imai_status_2125968161107546535.json",
         "20261126150144_twitter_com_kawaii_imai_status_2125968252891435202.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:57"
     },
     "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127032002_twitter_com_kawaii_imai_status_2126154050488193438.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2102078456628719617/GfyP-fy__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127083358_twitter_com_kawaii_imai_status_2126233056097063076.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2125096847916281856/fQIsQIaa_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127083525_twitter_com_kawaii_imai_status_2126233419332071871.json",
         "20261130142250_twitter_com_kawaii_imai_status_2127408014156345733.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261127105953_twitter_com_kawaii_imai_status_2126269774930092117.json",
         "20261127105959_twitter_com_kawaii_imai_status_2126269800184004849.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2107640242086051840/A3AuMYsb_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261128100339_twitter_com_kawaii_imai_status_2126618011247481332.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:13",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261128100339if_/https://pbs.twimg.com/profile_images/2107640242086051840/A3AuMYsb_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/1865662167120564224/GiHXnwwq_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261128100513_twitter_com_kawaii_imai_status_2126618405130387851.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261129145554_twitter_com_kawaii_imai_status_2127053947022266390.json",
         "20261129145617_twitter_com_kawaii_imai_status_2127054043034067364.json",
         "20261202081100_twitter_com_kawaii_imai_status_2128039214558396739.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:16",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261202081100if_/https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2127292920692879360/6urwRiQ1_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142048_twitter_com_kawaii_imai_status_2127407503986262090.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2112397687991455744/M_W8fLp__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142148_twitter_com_kawaii_imai_status_2127407755610968436.json",
         "20261130142152_twitter_com_kawaii_imai_status_2127407770744115444.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142212_twitter_com_kawaii_imai_status_2127407855561314662.json",
         "20261130142217_twitter_com_kawaii_imai_status_2127407874762842577.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2124873677716201472/ujvDQXPV_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142644_twitter_com_kawaii_imai_status_2127408994130215366.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2121568913641132032/-YOnjYEy_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201003824_twitter_com_kawaii_imai_status_2127562926722875670.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2121508113736220672/YO8V2cr6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201004001_twitter_com_kawaii_imai_status_2127563333243191299.json",
         "20261201004005_twitter_com_kawaii_imai_status_2127563350393725325.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2126997700042477568/2OHNyiY5_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201070617_twitter_com_kawaii_imai_status_2127660542135599443.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201110034_twitter_com_kawaii_imai_status_2127719501169078666.json",
         "20261201110038_twitter_com_kawaii_imai_status_2127719516042076299.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2122977664030089216/7Y7IJ2rk_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201121351_twitter_com_kawaii_imai_status_2127737940373860771.json",
         "20261201121858_twitter_com_kawaii_imai_status_2127739231678476595.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202025707_twitter_com_kawaii_imai_status_2127960224271401106.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2127741626412048384/KotExI8h_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202145803_twitter_com_kawaii_imai_status_2128141654016352696.json",
         "20261202145812_twitter_com_kawaii_imai_status_2128141688698999241.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2071878275631038464/5em4Wp_g_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203103510_twitter_com_kawaii_imai_status_2128437881232576964.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2118177778688524288/2Dr2ZtIc_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261204125438_twitter_com_kawaii_imai_status_2128835369609392456.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2127627788991787008/WfXfi-Vl_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261204125512_twitter_com_kawaii_imai_status_2128835510038909059.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2123453503033253888/cWq4JMUB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261205055221_twitter_com_kawaii_imai_status_2129091485085872607.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2125359044798074880/CbaUJJUz_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261205055302_twitter_com_kawaii_imai_status_2129091656205082939.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:18",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261205055302if_/https://pbs.twimg.com/profile_images/2125359044798074880/CbaUJJUz_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2127237083916075008/UTRUISZr_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261205115258_twitter_com_kawaii_imai_status_2129182237208064460.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:22",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261205115258if_/https://pbs.twimg.com/profile_images/2127237083916075008/UTRUISZr_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206105826_twitter_com_kawaii_imai_status_2129530900119740714.json",
         "20261206105830_twitter_com_kawaii_imai_status_2129530920508252477.json",
         "20261209133038_twitter_com_kawaii_imai_status_2130656367392465273.json",
         "20261209133050_twitter_com_kawaii_imai_status_2130656418764406995.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206105853_twitter_com_kawaii_imai_status_2129531016784265428.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2123765724208582656/6Wj7g47r_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261206105907_twitter_com_kawaii_imai_status_2129531072392397203.json",
         "20261206105911_twitter_com_kawaii_imai_status_2129531089278648684.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261206105911if_/https://pbs.twimg.com/profile_images/2123765724208582656/6Wj7g47r_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2101393257494347776/snUEOn10_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207090743_twitter_com_kawaii_imai_status_2129865426159194352.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208040001_twitter_com_kawaii_imai_status_2130150377861566939.json",
         "20261208040002_twitter_com_kawaii_imai_status_2130150383918236082.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2025099669857337348/HQTF7KkS_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208040057_twitter_com_kawaii_imai_status_2130150616060346385.json",
         "20261208040101_twitter_com_kawaii_imai_status_2130150633248641094.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2128670044838354944/FtDeGwjH_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208132542_twitter_com_kawaii_imai_status_2130292739111813496.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2130279851001323520/IQzn-ZXu_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209120449_twitter_com_kawaii_imai_status_2130634770573033875.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2116758135302246402/5qVS7EjZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210085418_twitter_com_kawaii_imai_status_2130949215937561041.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:58"
     },
     "https://pbs.twimg.com/profile_images/2129795355495763968/kZJbV1wF_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210085552_twitter_com_kawaii_imai_status_2130949609275134327.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2059478017093894144/F7g9Bo3Y_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210091443_twitter_com_kawaii_imai_status_2130954353024647378.json",
         "20261210091450_twitter_com_kawaii_imai_status_2130954381441093835.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2130947958640365569/dtBr2cTp_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210091507_twitter_com_kawaii_imai_status_2130954452719059088.json",
         "20261210091528_twitter_com_kawaii_imai_status_2130954539864109526.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2120241962494390272/TKDoD1uE_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210111539_twitter_com_kawaii_imai_status_2130984787645276496.json",
         "20261210111545_twitter_com_kawaii_imai_status_2130984813410869436.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2128837108047765504/zIJvFMfc_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210111640_twitter_com_kawaii_imai_status_2130985041794928641.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2123737069327626240/1BBtpufd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210112018_twitter_com_kawaii_imai_status_2130985958413910214.json",
         "20261210112031_twitter_com_kawaii_imai_status_2130986010515492915.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2120900784674246656/dOTHHb_i_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210132552_twitter_com_kawaii_imai_status_2131017557520105529.json",
         "20261210132556_twitter_com_kawaii_imai_status_2131017571424194699.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210132703_twitter_com_kawaii_imai_status_2131017852421542361.json",
         "20261210132725_twitter_com_kawaii_imai_status_2131017947179254178.json",
         "20261211025755_twitter_com_kawaii_imai_status_2131221916627456387.json",
         "20261211025802_twitter_com_kawaii_imai_status_2131221942967607345.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2020285307879579648/Gp5ruIBl_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210150713_twitter_com_kawaii_imai_status_2131043062977819113.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2079631240072998912/85et1SjZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210150811_twitter_com_kawaii_imai_status_2131043305450512633.json",
         "20261210150815_twitter_com_kawaii_imai_status_2131043323901264018.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/1835302827029377024/qQE3jNcz_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211025549_twitter_com_kawaii_imai_status_2131221385649521136.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2129144687839903744/pR0hf1eA_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211025945_twitter_com_kawaii_imai_status_2131222375182266547.json",
         "20261211025951_twitter_com_kawaii_imai_status_2131222400469807572.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2130877312774332417/VZOGEAUx_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211092222_twitter_com_kawaii_imai_status_2131318667501842807.json",
         "20261211092231_twitter_com_kawaii_imai_status_2131318704776655059.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2122146352029425664/cyPH0qG6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211092308_twitter_com_kawaii_imai_status_2131318858443293096.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2131165780083609600/jbqAHzLh_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261211145157_twitter_com_kawaii_imai_status_2131401608680616265.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:27",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261211145157if_/https://pbs.twimg.com/profile_images/2131165780083609600/jbqAHzLh_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2130706749514788865/42JyZ38Y_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261211145246_twitter_com_kawaii_imai_status_2131401814822248890.json",
         "20261211145250_twitter_com_kawaii_imai_status_2131401829066199380.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:34:29",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261211145250if_/https://pbs.twimg.com/profile_images/2130706749514788865/42JyZ38Y_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212072552_twitter_com_kawaii_imai_status_2131651736138117237.json",
         "20261212072646_twitter_com_kawaii_imai_status_2131651963083473125.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2128462474924142592/GofDfvXy_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212091608_twitter_com_kawaii_imai_status_2131679486383099917.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2132000326131814400/NQQGbCcl_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213092631_twitter_com_kawaii_imai_status_2132044484846535076.json",
         "20261213092804_twitter_com_kawaii_imai_status_2132044876758073417.json",
         "20261213092814_twitter_com_kawaii_imai_status_2132044918185201676.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2131719187769053184/IaSHWkhw_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213092804_twitter_com_kawaii_imai_status_2132044876758073417.json",
         "20261213092814_twitter_com_kawaii_imai_status_2132044918185201676.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2124355632010850304/oEW7Ns2D_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213093349_twitter_com_kawaii_imai_status_2132046321200882083.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/1903614475594588160/boAd6fb0_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213111700_twitter_com_kawaii_imai_status_2132072289034498351.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2131322913659990016/f3sh7_6J_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213122736_twitter_com_kawaii_imai_status_2132090055179309146.json",
         "20261215083542_twitter_com_kawaii_imai_status_2132756470911664430.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2113706874855981056/unihu5-A_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261214084258_twitter_com_kawaii_imai_status_2132395912463081567.json",
         "20261214084303_twitter_com_kawaii_imai_status_2132395934223065099.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2122296185654251520/WKt_DeiG_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261214150247_twitter_com_kawaii_imai_status_2132491499753615457.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2091484430825299968/FCon6xRa_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261215105545_twitter_com_kawaii_imai_status_2132791718089224435.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     },
     "https://pbs.twimg.com/profile_images/2123429159359975424/c1SZsP2J_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261215105950_twitter_com_kawaii_imai_status_2132792743579828396.json"
-      ]
+      ],
+      "last_updated": "2026-12-29T21:32:59"
     }
   },
   "media": {
@@ -19541,7 +19753,7 @@
       "last_updated": "2026-12-29T21:22:59"
     },
     "20261007124526_twitter_com_kawaii_imai_status_2107814557662290226.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19551,7 +19763,7 @@
           "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261007130522_twitter_com_kawaii_imai_status_2107819576113390009.json": {
       "status": "done",
@@ -19602,7 +19814,7 @@
       "miss_count": 2
     },
     "20261008045410_twitter_com_kawaii_imai_status_2108058345345351857.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19611,7 +19823,7 @@
           "https://pbs.twimg.com/profile_images/2027423783368511488/BkyHZST5_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261008090643_twitter_com_kawaii_imai_status_2108121904393667034.json": {
       "status": "failed",
@@ -19640,7 +19852,7 @@
       "last_updated": "2026-12-29T21:23:00"
     },
     "20261009042549_twitter_com_kawaii_imai_status_2108413600117440699.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19649,7 +19861,7 @@
           "https://pbs.twimg.com/profile_images/2027736451795083264/ZcI3Uul7_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261010142956_twitter_com_kawaii_imai_status_2108928019134079431.json": {
       "status": "done",
@@ -19664,7 +19876,7 @@
       "last_updated": "2026-12-29T21:23:00"
     },
     "20261011085204_twitter_com_kawaii_imai_status_2109205379385360488.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19673,10 +19885,10 @@
           "https://pbs.twimg.com/profile_images/2108923014373060608/baCTG74D_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085207_twitter_com_kawaii_imai_status_2109205393801101767.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19685,10 +19897,10 @@
           "https://pbs.twimg.com/profile_images/2108923014373060608/baCTG74D_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085222_twitter_com_kawaii_imai_status_2109205456485003532.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19697,10 +19909,10 @@
           "https://pbs.twimg.com/profile_images/2108923014373060608/baCTG74D_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085304_twitter_com_kawaii_imai_status_2109205632889008165.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19709,10 +19921,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085412_twitter_com_kawaii_imai_status_2109205919309631885.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HUU2SINasAAT8BE.jpg"
@@ -19723,10 +19935,10 @@
           "https://pbs.twimg.com/profile_images/2107339842220875776/Vud6uzNW_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085438_twitter_com_kawaii_imai_status_2109206024305688892.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19735,10 +19947,10 @@
           "https://pbs.twimg.com/profile_images/2094487354555641856/Qm4ao7MK_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085643_twitter_com_kawaii_imai_status_2109206550745387045.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19747,7 +19959,7 @@
           "https://pbs.twimg.com/profile_images/2062789350874890240/plgLA5bj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261011085707_twitter_com_kawaii_imai_status_2109206650871771146.json": {
       "status": "done",
@@ -19767,7 +19979,7 @@
       "last_updated": "2026-12-29T21:23:03"
     },
     "20261013035701_twitter_com_kawaii_imai_status_2109855904699203913.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19776,10 +19988,10 @@
           "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261013035706_twitter_com_kawaii_imai_status_2109855925528068367.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19788,7 +20000,7 @@
           "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261013093931_twitter_com_kawaii_imai_status_2109942099391156596.json": {
       "status": "done",
@@ -19824,7 +20036,7 @@
       "last_updated": "2026-12-29T21:23:01"
     },
     "20261013120151_twitter_com_kawaii_imai_status_2109977916855799948.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19833,7 +20045,7 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261013120327_twitter_com_kawaii_imai_status_2109978320427520491.json": {
       "status": "done",
@@ -19905,7 +20117,7 @@
       "last_updated": "2026-12-29T21:23:01"
     },
     "20261014084025_twitter_com_kawaii_imai_status_2110289612036005944.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19914,10 +20126,10 @@
           "https://pbs.twimg.com/profile_images/2096301120717000706/WTDahM4M_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261015083815_twitter_com_kawaii_imai_status_2110651455413842064.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HUmUQ0faAAA78aY.jpg"
@@ -19928,7 +20140,7 @@
           "https://pbs.twimg.com/profile_images/2093757224720207872/B4Z4BR0U_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261015084449_twitter_com_kawaii_imai_status_2110653105599824074.json": {
       "status": "done",
@@ -19966,7 +20178,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261017072558_twitter_com_kawaii_imai_status_2111358038724722925.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -19975,10 +20187,10 @@
           "https://pbs.twimg.com/profile_images/2088471262914064384/-Hi973kG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261018095545_twitter_com_kawaii_imai_status_2111758122239119381.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HU5Xgy8bAAAhr2X.jpg",
@@ -19992,10 +20204,10 @@
           "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261018095611_twitter_com_kawaii_imai_status_2111758231173574714.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20004,7 +20216,7 @@
           "https://pbs.twimg.com/profile_images/2108505470931697664/vxGEak0s_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261018115908_twitter_com_kawaii_imai_status_2111789174378615003.json": {
       "status": "done",
@@ -20018,7 +20230,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261018150707_twitter_com_kawaii_imai_status_2111836480075391072.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20027,10 +20239,10 @@
           "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261018225703_twitter_com_kawaii_imai_status_2111954743534961006.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20039,10 +20251,10 @@
           "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261019141840_twitter_com_kawaii_imai_status_2112186676030431722.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HU_4gjxbgAAMMfG.jpg"
@@ -20053,10 +20265,10 @@
           "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261019141844_twitter_com_kawaii_imai_status_2112186691045966077.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HU_4gjxbgAAMMfG.jpg"
@@ -20067,10 +20279,10 @@
           "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020105552_twitter_com_kawaii_imai_status_2112498025365160260.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20079,7 +20291,7 @@
           "https://pbs.twimg.com/profile_images/2106766469271007232/prV2ZKK7_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020105658_twitter_com_kawaii_imai_status_2112498302529012011.json": {
       "status": "done",
@@ -20115,7 +20327,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261020123607_twitter_com_kawaii_imai_status_2112523256725143814.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20124,10 +20336,10 @@
           "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020123613_twitter_com_kawaii_imai_status_2112523279110119642.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20136,10 +20348,10 @@
           "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020123651_twitter_com_kawaii_imai_status_2112523438556619079.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20148,10 +20360,10 @@
           "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020123750_twitter_com_kawaii_imai_status_2112523687044026436.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVEpJ_daAAAldZH.jpg"
@@ -20162,10 +20374,10 @@
           "https://pbs.twimg.com/profile_images/1805978249018920960/rE6iae4O_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020123833_twitter_com_kawaii_imai_status_2112523869177389097.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20174,7 +20386,7 @@
           "https://pbs.twimg.com/profile_images/2112182610696994816/_7d3ygVv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261020124005_twitter_com_kawaii_imai_status_2112524253916725492.json": {
       "status": "done",
@@ -20188,7 +20400,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261020124119_twitter_com_kawaii_imai_status_2112524561904529480.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20197,7 +20409,7 @@
           "https://pbs.twimg.com/profile_images/2112275800900956160/yV8dGfEl_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261020135247_twitter_com_kawaii_imai_status_2112542548279677256.json": {
       "status": "done",
@@ -20233,7 +20445,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261022111255_twitter_com_kawaii_imai_status_2113227093656134127.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVOZWfcbQAALIGn.jpg"
@@ -20244,7 +20456,7 @@
           "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261022122429_twitter_com_kawaii_imai_status_2113245104353976769.json": {
       "status": "done",
@@ -20292,7 +20504,7 @@
       "last_updated": "2026-12-29T21:23:02"
     },
     "20261022225109_twitter_com_kawaii_imai_status_2113402810876531023.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVPmhX1b0AAE3Ed.jpg"
@@ -20303,10 +20515,10 @@
           "https://pbs.twimg.com/profile_images/2113256736190795776/BghuWcdd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261022225121_twitter_com_kawaii_imai_status_2113402858137940257.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVPmhX1b0AAE3Ed.jpg"
@@ -20317,10 +20529,10 @@
           "https://pbs.twimg.com/profile_images/2113256736190795776/BghuWcdd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261023031211_twitter_com_kawaii_imai_status_2113468501323284495.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20329,10 +20541,10 @@
           "https://pbs.twimg.com/profile_images/2112250821526392832/ARiIUzCa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261023130812_twitter_com_kawaii_imai_status_2113618490829820394.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20341,10 +20553,10 @@
           "https://pbs.twimg.com/profile_images/2105931955376365568/q1KRUYXZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261023130835_twitter_com_kawaii_imai_status_2113618587428729003.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20353,10 +20565,10 @@
           "https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261023131326_twitter_com_kawaii_imai_status_2113619811901263993.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20365,10 +20577,10 @@
           "https://pbs.twimg.com/profile_images/2090457062434045952/7KtuowDe_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261023131331_twitter_com_kawaii_imai_status_2113619832042316185.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20377,10 +20589,10 @@
           "https://pbs.twimg.com/profile_images/2090457062434045952/7KtuowDe_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261023131405_twitter_com_kawaii_imai_status_2113619974141202626.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20389,10 +20601,10 @@
           "https://pbs.twimg.com/profile_images/2112136248072744960/zM0u3oEn_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261024040037_twitter_com_kawaii_imai_status_2113843075504349279.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20401,10 +20613,10 @@
           "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261024132000_twitter_com_kawaii_imai_status_2113983849957122193.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20413,10 +20625,10 @@
           "https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261024132010_twitter_com_kawaii_imai_status_2113983892315365715.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20425,7 +20637,7 @@
           "https://pbs.twimg.com/profile_images/2111491484155543552/RNSuLdAU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261024132134_twitter_com_kawaii_imai_status_2113984244917957045.json": {
       "status": "done",
@@ -20521,7 +20733,7 @@
       "last_updated": "2026-12-29T21:23:03"
     },
     "20261025140318_twitter_com_kawaii_imai_status_2114357133483671557.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20530,7 +20742,7 @@
           "https://pbs.twimg.com/profile_images/2052323306418626566/s5rMwD5k_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261025150504_twitter_com_kawaii_imai_status_2114372677171556673.json": {
       "status": "done",
@@ -20545,7 +20757,7 @@
       "last_updated": "2026-12-29T21:23:03"
     },
     "20261025150518_twitter_com_kawaii_imai_status_2114372736881676667.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20554,10 +20766,10 @@
           "https://pbs.twimg.com/profile_images/2092519007610118145/cevOQhIq_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261025225829_twitter_com_kawaii_imai_status_2114491820046704844.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20566,10 +20778,10 @@
           "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261026085302_twitter_com_kawaii_imai_status_2114641442849309021.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HViECqSbIAA8TvD.jpg"
@@ -20580,10 +20792,10 @@
           "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261026085644_twitter_com_kawaii_imai_status_2114642373007569349.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVNgy5raIAAVpUp.jpg",
@@ -20595,7 +20807,7 @@
           "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261027103847_twitter_com_kawaii_imai_status_2115030442269380983.json": {
       "status": "done",
@@ -20609,7 +20821,7 @@
       "last_updated": "2026-12-29T21:23:03"
     },
     "20261028131733_twitter_com_kawaii_imai_status_2115432786966585696.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVt2m7mbQAAyIGW.jpg",
@@ -20624,10 +20836,10 @@
           "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:33"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261029043118_twitter_com_kawaii_imai_status_2115662736822767952.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20636,10 +20848,10 @@
           "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261029043205_twitter_com_kawaii_imai_status_2115662935918067895.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20648,7 +20860,7 @@
           "https://pbs.twimg.com/profile_images/2115147030138081280/UBp8mLoN_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261029092137_twitter_com_kawaii_imai_status_2115735798293413996.json": {
       "status": "done",
@@ -20662,7 +20874,7 @@
       "last_updated": "2026-12-29T21:23:03"
     },
     "20261029102244_twitter_com_kawaii_imai_status_2115751180114735464.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20671,10 +20883,10 @@
           "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261030015047_twitter_com_kawaii_imai_status_2115984728792940552.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20683,10 +20895,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261030103218_twitter_com_kawaii_imai_status_2116115975057866810.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HV3fv1vbgAA4a21.jpg",
@@ -20700,10 +20912,10 @@
           "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:54"
     },
     "20261030103252_twitter_com_kawaii_imai_status_2116116118809227340.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HV2soaZbwAA2_xh.jpg",
@@ -20717,7 +20929,7 @@
           "https://pbs.twimg.com/profile_images/2096494892021342208/5E5RXuyK_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:55"
     },
     "20261030103624_twitter_com_kawaii_imai_status_2116117004310782315.json": {
       "status": "done",
@@ -20754,7 +20966,7 @@
       "last_updated": "2026-12-29T21:23:04"
     },
     "20261031001109_twitter_com_kawaii_imai_status_2116322044325597633.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20764,10 +20976,10 @@
           "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261031142609_twitter_com_kawaii_imai_status_2116537213722972538.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20777,7 +20989,7 @@
           "https://pbs.twimg.com/profile_images/2112952700015153152/i2YyYwWe_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:55"
     },
     "20261101111630_twitter_com_kawaii_imai_status_2116851873634484665.json": {
       "status": "done",
@@ -20813,7 +21025,7 @@
       "last_updated": "2026-12-29T21:23:04"
     },
     "20261102145502_twitter_com_kawaii_imai_status_2117269257214193873.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20822,10 +21034,10 @@
           "https://pbs.twimg.com/profile_images/2117258382352805888/vc2d-Rzo_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:55"
     },
     "20261103033632_twitter_com_kawaii_imai_status_2117460893835653484.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20834,10 +21046,10 @@
           "https://pbs.twimg.com/profile_images/2054977057608900608/_nnDw_2u_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:55"
     },
     "20261103033757_twitter_com_kawaii_imai_status_2117461250770948329.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20846,7 +21058,7 @@
           "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261104021108_twitter_com_kawaii_imai_status_2117801790821568593.json": {
       "status": "done",
@@ -20871,7 +21083,7 @@
       "last_updated": "2026-12-29T21:23:04"
     },
     "20261104225502_twitter_com_kawaii_imai_status_2118114830116860181.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20880,10 +21092,10 @@
           "https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261105114118_twitter_com_kawaii_imai_status_2118307667714494486.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -20892,10 +21104,10 @@
           "https://pbs.twimg.com/profile_images/2112565912935022592/56MVx8wl_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261105124404_twitter_com_kawaii_imai_status_2118323460397281388.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWXKK0qbkAARsKz.jpg"
@@ -20906,7 +21118,7 @@
           "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:55"
     },
     "20261105124641_twitter_com_kawaii_imai_status_2118324119293051053.json": {
       "status": "done",
@@ -20967,7 +21179,7 @@
       "last_updated": "2026-12-29T21:23:04"
     },
     "20261107115255_twitter_com_kawaii_imai_status_2119035365764005980.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWgY4zpa0AAaNZN.jpg"
@@ -20978,10 +21190,10 @@
           "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261107115257_twitter_com_kawaii_imai_status_2119035375075447284.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWgY4zpa0AAaNZN.jpg"
@@ -20992,7 +21204,7 @@
           "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261107131524_twitter_com_kawaii_imai_status_2119056121831035249.json": {
       "status": "done",
@@ -21006,7 +21218,7 @@
       "last_updated": "2026-12-29T21:23:05"
     },
     "20261107131625_twitter_com_kawaii_imai_status_2119056378614645230.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWhOyCUaoAA_gJU.jpg",
@@ -21018,10 +21230,10 @@
           "https://pbs.twimg.com/profile_images/2112773997029163008/CL-hVjX3_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261107131737_twitter_com_kawaii_imai_status_2119056681267302683.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWgGlKNaUAA39vt.jpg"
@@ -21032,7 +21244,7 @@
           "https://pbs.twimg.com/profile_images/2112157148579078144/PW4ghVJw_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261107132028_twitter_com_kawaii_imai_status_2119057396484219169.json": {
       "status": "done",
@@ -21117,7 +21329,7 @@
       "last_updated": "2026-12-29T21:23:05"
     },
     "20261108095949_twitter_com_kawaii_imai_status_2119369291023913346.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21126,7 +21338,7 @@
           "https://pbs.twimg.com/profile_images/2090844741244219392/cyDCWA5O_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261108125235_twitter_com_kawaii_imai_status_2119412770479440143.json": {
       "status": "done",
@@ -21162,7 +21374,7 @@
       "last_updated": "2026-12-29T21:23:05"
     },
     "20261108135810_twitter_com_kawaii_imai_status_2119429272003854454.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWUuYHjaEAAO1rH.jpg"
@@ -21173,10 +21385,10 @@
           "https://pbs.twimg.com/profile_images/2117658141861261312/KKfrDwky_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261109052329_twitter_com_kawaii_imai_status_2119662136314212647.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21185,7 +21397,7 @@
           "https://pbs.twimg.com/profile_images/1430118149144256514/mhYnEPWN_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261109081659_twitter_com_kawaii_imai_status_2119705799748718712.json": {
       "status": "done",
@@ -21216,7 +21428,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261109081713_twitter_com_kawaii_imai_status_2119705858821226536.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21225,10 +21437,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261109081721_twitter_com_kawaii_imai_status_2119705890005881023.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21237,10 +21449,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261109081756_twitter_com_kawaii_imai_status_2119706037284753836.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21249,7 +21461,7 @@
           "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261109081915_twitter_com_kawaii_imai_status_2119706368265564302.json": {
       "status": "done",
@@ -21263,7 +21475,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261109093306_twitter_com_kawaii_imai_status_2119724954262667493.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21272,10 +21484,10 @@
           "https://pbs.twimg.com/profile_images/2074830605200535552/6F__D4nd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261109093311_twitter_com_kawaii_imai_status_2119724973829099877.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21284,7 +21496,7 @@
           "https://pbs.twimg.com/profile_images/2074830605200535552/6F__D4nd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261109093438_twitter_com_kawaii_imai_status_2119725340377682088.json": {
       "status": "done",
@@ -21320,7 +21532,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261109145753_twitter_com_kawaii_imai_status_2119806690304704583.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21329,10 +21541,10 @@
           "https://pbs.twimg.com/profile_images/2082996942142124032/lmE6GTPo_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261109150436_twitter_com_kawaii_imai_status_2119808378801426661.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21341,10 +21553,10 @@
           "https://pbs.twimg.com/profile_images/2119280980615942144/bIuBvCu-_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261110113711_twitter_com_kawaii_imai_status_2120118570004967847.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21354,7 +21566,7 @@
           "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261110114959_twitter_com_kawaii_imai_status_2120121792480367023.json": {
       "status": "done",
@@ -21368,7 +21580,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261110141549_twitter_com_kawaii_imai_status_2120158491453345936.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21377,7 +21589,7 @@
           "https://pbs.twimg.com/profile_images/2105617075486244864/W-nsm9TP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261111033014_twitter_com_kawaii_imai_status_2120358411770753064.json": {
       "status": "done",
@@ -21404,7 +21616,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261111075150_twitter_com_kawaii_imai_status_2120424246648373273.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21413,10 +21625,10 @@
           "https://pbs.twimg.com/profile_images/2120076308491403264/XSk1aeFZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261111075154_twitter_com_kawaii_imai_status_2120424260946849978.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21425,7 +21637,7 @@
           "https://pbs.twimg.com/profile_images/2120076308491403264/XSk1aeFZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261111092933_twitter_com_kawaii_imai_status_2120448837261386210.json": {
       "status": "done",
@@ -21462,7 +21674,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261111130448_twitter_com_kawaii_imai_status_2120503007884538348.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21471,7 +21683,7 @@
           "https://pbs.twimg.com/profile_images/2112152161903939584/nwiCdAMZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261111132023_twitter_com_kawaii_imai_status_2120506928287883437.json": {
       "status": "done",
@@ -21530,7 +21742,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261111231129_twitter_com_kawaii_imai_status_2120655684824093075.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21539,7 +21751,7 @@
           "https://pbs.twimg.com/profile_images/1670863898789183488/e4y2kWmI_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261112091809_twitter_com_kawaii_imai_status_2120808355296084273.json": {
       "status": "done",
@@ -21564,7 +21776,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261112140145_twitter_com_kawaii_imai_status_2120879727607251125.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HW5xzYJW0AA2-e0.jpg"
@@ -21575,7 +21787,7 @@
           "https://pbs.twimg.com/profile_images/2103064899911897089/S2d4YqfG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261113142006_twitter_com_kawaii_imai_status_2121246730670965160.json": {
       "status": "done",
@@ -21589,7 +21801,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261113145359_twitter_com_kawaii_imai_status_2121255258911592787.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HW-P6FQXAAA4u2j.jpg"
@@ -21600,7 +21812,7 @@
           "https://pbs.twimg.com/profile_images/2110612481085521920/L1JNkMl5_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261113145911_twitter_com_kawaii_imai_status_2121256567312179530.json": {
       "status": "done",
@@ -21625,7 +21837,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261114034116_twitter_com_kawaii_imai_status_2121448351678021651.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXA-tloacAE82NH.jpg"
@@ -21636,10 +21848,10 @@
           "https://pbs.twimg.com/profile_images/2120656456387375104/yXrGva3u_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261114071732_twitter_com_kawaii_imai_status_2121502778959016070.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXEK6KdbMAAjxFh.jpg",
@@ -21653,7 +21865,7 @@
           "https://pbs.twimg.com/profile_images/2033628124311916546/g9IIycrJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261114072103_twitter_com_kawaii_imai_status_2121503663768449221.json": {
       "status": "done",
@@ -21723,7 +21935,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261114115428_twitter_com_kawaii_imai_status_2121572470268592541.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21732,10 +21944,10 @@
           "https://pbs.twimg.com/profile_images/2113669324183592960/UNL5zhO__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261114115441_twitter_com_kawaii_imai_status_2121572525910131032.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21745,10 +21957,10 @@
           "https://pbs.twimg.com/profile_images/2113669324183592960/UNL5zhO__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261114115604_twitter_com_kawaii_imai_status_2121572871046889513.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HW96wNQbAAABClV.jpg",
@@ -21760,7 +21972,7 @@
           "https://pbs.twimg.com/profile_images/2120247186189684736/N34paIDU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261114130401_twitter_com_kawaii_imai_status_2121589975175385158.json": {
       "status": "done",
@@ -21798,7 +22010,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261115091029_twitter_com_kawaii_imai_status_2121893589127229893.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21807,7 +22019,7 @@
           "https://pbs.twimg.com/profile_images/2098003480896274432/fy57aJhr_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261115091450_twitter_com_kawaii_imai_status_2121894685769929018.json": {
       "status": "done",
@@ -21821,7 +22033,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261115091759_twitter_com_kawaii_imai_status_2121895477868396655.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HW-bkp7a0AA28LT.jpg",
@@ -21835,7 +22047,7 @@
           "https://pbs.twimg.com/profile_images/2107076772206706688/OtM9kfad_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261115102858_twitter_com_kawaii_imai_status_2121913340037587242.json": {
       "status": "done",
@@ -21849,7 +22061,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261115150109_twitter_com_kawaii_imai_status_2121981838063464623.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXJTa4SasAARWrb.jpg",
@@ -21861,10 +22073,10 @@
           "https://pbs.twimg.com/profile_images/2121862912495251456/IWczyjqQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261117112724_twitter_com_kawaii_imai_status_2122652823846518923.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21873,10 +22085,10 @@
           "https://pbs.twimg.com/profile_images/2065994757302566912/A2aCzvVM_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261118091115_twitter_com_kawaii_imai_status_2122980945204842564.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXWkzN4aYAA1pn1.jpg",
@@ -21888,10 +22100,10 @@
           "https://pbs.twimg.com/profile_images/2122771441485799424/HrGZ4uOP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261118091214_twitter_com_kawaii_imai_status_2122981194262573264.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -21902,10 +22114,10 @@
           "https://pbs.twimg.com/profile_images/2085524430042562560/oU-4jjT9_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261118091429_twitter_com_kawaii_imai_status_2122981758836826557.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXYQR05aoAAnw_F.jpg"
@@ -21916,7 +22128,7 @@
           "https://pbs.twimg.com/profile_images/2122650964327022592/2tzXbfGY_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261118124637_twitter_com_kawaii_imai_status_2123035145032843377.json": {
       "status": "done",
@@ -21943,7 +22155,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261118125007_twitter_com_kawaii_imai_status_2123036027657060711.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXaFB9lW0AAVIj0.jpg",
@@ -21955,10 +22167,10 @@
           "https://pbs.twimg.com/profile_images/2116986758726574080/cJEFq3vO_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261118151954_twitter_com_kawaii_imai_status_2123073722626245092.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21967,10 +22179,10 @@
           "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261119150833_twitter_com_kawaii_imai_status_2123433252195299333.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -21979,10 +22191,10 @@
           "https://pbs.twimg.com/profile_images/2065809194167808000/omfQQ_mB_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261122055657_twitter_com_kawaii_imai_status_2124381600179982717.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXtDHUFaoAAIHPD.jpg"
@@ -21993,10 +22205,10 @@
           "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261122134609_twitter_com_kawaii_imai_status_2124499677819342865.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXugnu2W0AAyq0N.jpg"
@@ -22007,10 +22219,10 @@
           "https://pbs.twimg.com/profile_images/2121314997473312768/X2u6zCfC_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261122134626_twitter_com_kawaii_imai_status_2124499749223223651.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22019,10 +22231,10 @@
           "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:34:08"
     },
     "20261122134629_twitter_com_kawaii_imai_status_2124499763731325323.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22031,10 +22243,10 @@
           "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:34:08"
     },
     "20261122135808_twitter_com_kawaii_imai_status_2124502695440740724.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22043,7 +22255,7 @@
           "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261122135831_twitter_com_kawaii_imai_status_2124502791792291982.json": {
       "status": "done",
@@ -22057,7 +22269,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261123032143_twitter_com_kawaii_imai_status_2124704925301256586.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22066,10 +22278,10 @@
           "https://pbs.twimg.com/profile_images/2061314473768718337/LusnPfoj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261123032148_twitter_com_kawaii_imai_status_2124704942485389738.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22078,10 +22290,10 @@
           "https://pbs.twimg.com/profile_images/2061314473768718337/LusnPfoj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261123032233_twitter_com_kawaii_imai_status_2124705131858178294.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXw9WlsWcAAdh1y.jpg",
@@ -22093,10 +22305,10 @@
           "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261123032237_twitter_com_kawaii_imai_status_2124705148220178777.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXw9WlsWcAAdh1y.jpg",
@@ -22108,7 +22320,7 @@
           "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261123032425_twitter_com_kawaii_imai_status_2124705601184035026.json": {
       "status": "done",
@@ -22122,7 +22334,7 @@
       "last_updated": "2026-12-29T21:23:06"
     },
     "20261123104344_twitter_com_kawaii_imai_status_2124816162332827846.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXymHSUbIAAEJUb.jpg",
@@ -22135,10 +22347,10 @@
           "https://pbs.twimg.com/profile_images/2103074741393522688/_ZZuJz9j_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261123104348_twitter_com_kawaii_imai_status_2124816177272861183.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXymHSUbIAAEJUb.jpg",
@@ -22151,10 +22363,10 @@
           "https://pbs.twimg.com/profile_images/2103074741393522688/_ZZuJz9j_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261123104430_twitter_com_kawaii_imai_status_2124816352443830597.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXyuvEnWQAAkcfj.jpg",
@@ -22167,10 +22379,10 @@
           "https://pbs.twimg.com/profile_images/2120326303694102528/WPjb5a9f_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261123123127_twitter_com_kawaii_imai_status_2124843269733728753.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXzl7tQaIAApHi4.jpg"
@@ -22181,10 +22393,10 @@
           "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124095926_twitter_com_kawaii_imai_status_2125167400522047510.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22193,10 +22405,10 @@
           "https://pbs.twimg.com/profile_images/2124693345658417152/KnVEBIzc_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124100022_twitter_com_kawaii_imai_status_2125167635763785744.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22205,10 +22417,10 @@
           "https://pbs.twimg.com/profile_images/2124337217296601088/FDeMyHTv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124131430_twitter_com_kawaii_imai_status_2125216489691402363.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22217,7 +22429,7 @@
           "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124132956_twitter_com_kawaii_imai_status_2125220372450861273.json": {
       "status": "done",
@@ -22231,7 +22443,7 @@
       "last_updated": "2026-12-29T21:23:07"
     },
     "20261124133026_twitter_com_kawaii_imai_status_2125220499529871687.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22240,10 +22452,10 @@
           "https://pbs.twimg.com/profile_images/2124337217296601088/FDeMyHTv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124224432_twitter_com_kawaii_imai_status_2125359945407516932.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22252,10 +22464,10 @@
           "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124224600_twitter_com_kawaii_imai_status_2125360312954368131.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22264,10 +22476,10 @@
           "https://pbs.twimg.com/profile_images/2119519489448693760/fvUsFF7M_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261124224628_twitter_com_kawaii_imai_status_2125360430298394651.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HX5wR5jb0AAMRuw.jpg"
@@ -22278,10 +22490,10 @@
           "https://pbs.twimg.com/profile_images/2096171565784432640/MUihhXhm_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261125091639_twitter_com_kawaii_imai_status_2125519022582284386.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HX8Vdm3bIAAz1GJ.jpg"
@@ -22292,10 +22504,10 @@
           "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261125091716_twitter_com_kawaii_imai_status_2125519177486364938.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HX8Vdm3bIAAz1GJ.jpg"
@@ -22306,10 +22518,10 @@
           "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261125134635_twitter_com_kawaii_imai_status_2125586953546702884.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22318,10 +22530,10 @@
           "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261125134639_twitter_com_kawaii_imai_status_2125586970466541924.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22330,10 +22542,10 @@
           "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261125230245_twitter_com_kawaii_imai_status_2125726916745515409.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22342,10 +22554,10 @@
           "https://pbs.twimg.com/profile_images/2030486219906506752/Z3cq9R6F_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261126085644_twitter_com_kawaii_imai_status_2125876395612184873.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22354,10 +22566,10 @@
           "https://pbs.twimg.com/profile_images/2122608893045956608/4F2zyCWd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261126085648_twitter_com_kawaii_imai_status_2125876412745916639.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22366,10 +22578,10 @@
           "https://pbs.twimg.com/profile_images/2122608893045956608/4F2zyCWd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261126150122_twitter_com_kawaii_imai_status_2125968161107546535.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYAfLF9b0AAWiNt.jpg",
@@ -22382,10 +22594,10 @@
           "https://pbs.twimg.com/profile_images/2101185829557387265/vie7LRBG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261126150144_twitter_com_kawaii_imai_status_2125968252891435202.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYAfLF9b0AAWiNt.jpg",
@@ -22398,7 +22610,7 @@
           "https://pbs.twimg.com/profile_images/2101185829557387265/vie7LRBG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261126151413_twitter_com_kawaii_imai_status_2125971395473772792.json": {
       "status": "done",
@@ -22472,7 +22684,7 @@
       "last_updated": "2026-12-29T21:23:08"
     },
     "20261127032002_twitter_com_kawaii_imai_status_2126154050488193438.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22481,10 +22693,10 @@
           "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261127083358_twitter_com_kawaii_imai_status_2126233056097063076.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22493,10 +22705,10 @@
           "https://pbs.twimg.com/profile_images/2102078456628719617/GfyP-fy__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261127083525_twitter_com_kawaii_imai_status_2126233419332071871.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22505,10 +22717,10 @@
           "https://pbs.twimg.com/profile_images/2125096847916281856/fQIsQIaa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261127105953_twitter_com_kawaii_imai_status_2126269774930092117.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYHswKabQAAEsI9.jpg",
@@ -22521,10 +22733,10 @@
           "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261127105959_twitter_com_kawaii_imai_status_2126269800184004849.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYHswKabQAAEsI9.jpg",
@@ -22537,10 +22749,10 @@
           "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261128100339_twitter_com_kawaii_imai_status_2126618011247481332.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYIGRrbawAAHLvN.jpg",
@@ -22553,10 +22765,10 @@
           "https://pbs.twimg.com/profile_images/2107640242086051840/A3AuMYsb_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261128100513_twitter_com_kawaii_imai_status_2126618405130387851.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22565,7 +22777,7 @@
           "https://pbs.twimg.com/profile_images/1865662167120564224/GiHXnwwq_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261128100604_twitter_com_kawaii_imai_status_2126618619086057980.json": {
       "status": "done",
@@ -22601,7 +22813,7 @@
       "last_updated": "2026-12-29T21:23:09"
     },
     "20261129145554_twitter_com_kawaii_imai_status_2127053947022266390.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYOIfhjbEAAKsnN.jpg",
@@ -22614,10 +22826,10 @@
           "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261129145617_twitter_com_kawaii_imai_status_2127054043034067364.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22626,10 +22838,10 @@
           "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261130142048_twitter_com_kawaii_imai_status_2127407503986262090.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22638,10 +22850,10 @@
           "https://pbs.twimg.com/profile_images/2127292920692879360/6urwRiQ1_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142121_twitter_com_kawaii_imai_status_2127407638677967250.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22650,10 +22862,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261130142132_twitter_com_kawaii_imai_status_2127407685478047766.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22662,10 +22874,10 @@
           "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:53"
     },
     "20261130142148_twitter_com_kawaii_imai_status_2127407755610968436.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYYBdbJasAAsxog.jpg"
@@ -22676,10 +22888,10 @@
           "https://pbs.twimg.com/profile_images/2112397687991455744/M_W8fLp__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142152_twitter_com_kawaii_imai_status_2127407770744115444.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYYBdbJasAAsxog.jpg"
@@ -22690,10 +22902,10 @@
           "https://pbs.twimg.com/profile_images/2112397687991455744/M_W8fLp__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142212_twitter_com_kawaii_imai_status_2127407855561314662.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYYOX0YbUAAH8HW.jpg"
@@ -22704,10 +22916,10 @@
           "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142217_twitter_com_kawaii_imai_status_2127407874762842577.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYYOX0YbUAAH8HW.jpg"
@@ -22718,10 +22930,10 @@
           "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142250_twitter_com_kawaii_imai_status_2127408014156345733.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22730,7 +22942,7 @@
           "https://pbs.twimg.com/profile_images/2125096847916281856/fQIsQIaa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261130142613_twitter_com_kawaii_imai_status_2127408864266224099.json": {
       "status": "done",
@@ -22744,7 +22956,7 @@
       "last_updated": "2026-12-29T21:23:09"
     },
     "20261130142644_twitter_com_kawaii_imai_status_2127408994130215366.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HX-Qa0UacAAnUvh.jpg",
@@ -22757,10 +22969,10 @@
           "https://pbs.twimg.com/profile_images/2124873677716201472/ujvDQXPV_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201003824_twitter_com_kawaii_imai_status_2127562926722875670.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22769,10 +22981,10 @@
           "https://pbs.twimg.com/profile_images/2121568913641132032/-YOnjYEy_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201003935_twitter_com_kawaii_imai_status_2127563224795275290.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYWtWetaQAEkoHI.jpg"
@@ -22783,10 +22995,10 @@
           "https://pbs.twimg.com/profile_images/2098003480896274432/fy57aJhr_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261201004001_twitter_com_kawaii_imai_status_2127563333243191299.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22795,10 +23007,10 @@
           "https://pbs.twimg.com/profile_images/2121508113736220672/YO8V2cr6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201004005_twitter_com_kawaii_imai_status_2127563350393725325.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22807,10 +23019,10 @@
           "https://pbs.twimg.com/profile_images/2121508113736220672/YO8V2cr6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201070324_twitter_com_kawaii_imai_status_2127659813354250732.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYbZug-asAAS9dd.jpg",
@@ -22825,10 +23037,10 @@
           "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261201070617_twitter_com_kawaii_imai_status_2127660542135599443.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYajYrpb0AANUA-.jpg"
@@ -22839,7 +23051,7 @@
           "https://pbs.twimg.com/profile_images/2126997700042477568/2OHNyiY5_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201093131_twitter_com_kawaii_imai_status_2127697088930795540.json": {
       "status": "done",
@@ -22864,7 +23076,7 @@
       "last_updated": "2026-12-29T21:23:10"
     },
     "20261201110034_twitter_com_kawaii_imai_status_2127719501169078666.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYcAfGKbMAA8ij3.jpg"
@@ -22875,10 +23087,10 @@
           "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201110038_twitter_com_kawaii_imai_status_2127719516042076299.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYcAfGKbMAA8ij3.jpg"
@@ -22889,7 +23101,7 @@
           "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201110451_twitter_com_kawaii_imai_status_2127720577301631328.json": {
       "status": "done",
@@ -22903,7 +23115,7 @@
       "last_updated": "2026-12-29T21:23:10"
     },
     "20261201121351_twitter_com_kawaii_imai_status_2127737940373860771.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22912,10 +23124,10 @@
           "https://pbs.twimg.com/profile_images/2122977664030089216/7Y7IJ2rk_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261201121858_twitter_com_kawaii_imai_status_2127739231678476595.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22924,10 +23136,10 @@
           "https://pbs.twimg.com/profile_images/2122977664030089216/7Y7IJ2rk_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261202025707_twitter_com_kawaii_imai_status_2127960224271401106.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -22936,10 +23148,10 @@
           "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261202081100_twitter_com_kawaii_imai_status_2128039214558396739.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYg2SbsaUAAGoZi.jpg"
@@ -22950,10 +23162,10 @@
           "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261202145803_twitter_com_kawaii_imai_status_2128141654016352696.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYhuL2vbcAAXWGl.jpg"
@@ -22964,10 +23176,10 @@
           "https://pbs.twimg.com/profile_images/2127741626412048384/KotExI8h_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261202145812_twitter_com_kawaii_imai_status_2128141688698999241.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYhuL2vbcAAXWGl.jpg"
@@ -22978,7 +23190,7 @@
           "https://pbs.twimg.com/profile_images/2127741626412048384/KotExI8h_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261203094739_twitter_com_kawaii_imai_status_2128425924643389707.json": {
       "status": "done",
@@ -22992,7 +23204,7 @@
       "last_updated": "2026-12-29T21:23:10"
     },
     "20261203103510_twitter_com_kawaii_imai_status_2128437881232576964.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23001,10 +23213,10 @@
           "https://pbs.twimg.com/profile_images/2071878275631038464/5em4Wp_g_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261204125402_twitter_com_kawaii_imai_status_2128835220015284366.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23014,10 +23226,10 @@
           "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261204125438_twitter_com_kawaii_imai_status_2128835369609392456.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23026,10 +23238,10 @@
           "https://pbs.twimg.com/profile_images/2118177778688524288/2Dr2ZtIc_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261204125512_twitter_com_kawaii_imai_status_2128835510038909059.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23038,10 +23250,10 @@
           "https://pbs.twimg.com/profile_images/2127627788991787008/WfXfi-Vl_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261205055221_twitter_com_kawaii_imai_status_2129091485085872607.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23051,10 +23263,10 @@
           "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261205055302_twitter_com_kawaii_imai_status_2129091656205082939.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYtyyZ0bMAERtXZ.jpg",
@@ -23066,10 +23278,10 @@
           "https://pbs.twimg.com/profile_images/2125359044798074880/CbaUJJUz_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261205115258_twitter_com_kawaii_imai_status_2129182237208064460.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23078,10 +23290,10 @@
           "https://pbs.twimg.com/profile_images/2127237083916075008/UTRUISZr_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:00"
     },
     "20261206105826_twitter_com_kawaii_imai_status_2129530900119740714.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23090,10 +23302,10 @@
           "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261206105830_twitter_com_kawaii_imai_status_2129530920508252477.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23102,10 +23314,10 @@
           "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261206105853_twitter_com_kawaii_imai_status_2129531016784265428.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23114,10 +23326,10 @@
           "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261206105907_twitter_com_kawaii_imai_status_2129531072392397203.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23126,10 +23338,10 @@
           "https://pbs.twimg.com/profile_images/2123765724208582656/6Wj7g47r_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261206105911_twitter_com_kawaii_imai_status_2129531089278648684.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23138,7 +23350,7 @@
           "https://pbs.twimg.com/profile_images/2123765724208582656/6Wj7g47r_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261206144659_twitter_com_kawaii_imai_status_2129588419991097407.json": {
       "status": "done",
@@ -23152,7 +23364,7 @@
       "last_updated": "2026-12-29T21:23:10"
     },
     "20261207090743_twitter_com_kawaii_imai_status_2129865426159194352.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY6PjyKbQAESX1h.jpg"
@@ -23163,10 +23375,10 @@
           "https://pbs.twimg.com/profile_images/2101393257494347776/snUEOn10_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261208040001_twitter_com_kawaii_imai_status_2130150377861566939.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYPeQaYaUAAb2km.jpg",
@@ -23180,10 +23392,10 @@
           "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261208040002_twitter_com_kawaii_imai_status_2130150383918236082.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYPeQaYaUAAb2km.jpg",
@@ -23197,10 +23409,10 @@
           "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261208040057_twitter_com_kawaii_imai_status_2130150616060346385.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY8JAYra8AEqnjB.jpg"
@@ -23211,10 +23423,10 @@
           "https://pbs.twimg.com/profile_images/2025099669857337348/HQTF7KkS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261208040101_twitter_com_kawaii_imai_status_2130150633248641094.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY8JAYra8AEqnjB.jpg"
@@ -23225,10 +23437,10 @@
           "https://pbs.twimg.com/profile_images/2025099669857337348/HQTF7KkS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261208132542_twitter_com_kawaii_imai_status_2130292739111813496.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZAjPYfa8AA0MfR.jpg",
@@ -23242,7 +23454,7 @@
           "https://pbs.twimg.com/profile_images/2128670044838354944/FtDeGwjH_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261209094106_twitter_com_kawaii_imai_status_2130598603760771376.json": {
       "status": "done",
@@ -23267,7 +23479,7 @@
       "last_updated": "2026-12-29T21:23:11"
     },
     "20261209120449_twitter_com_kawaii_imai_status_2130634770573033875.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23276,10 +23488,10 @@
           "https://pbs.twimg.com/profile_images/2130279851001323520/IQzn-ZXu_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261209120606_twitter_com_kawaii_imai_status_2130635096659296302.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23288,7 +23500,7 @@
           "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261209121127_twitter_com_kawaii_imai_status_2130636442749784517.json": {
       "status": "done",
@@ -23302,7 +23514,7 @@
       "last_updated": "2026-12-29T21:23:11"
     },
     "20261209133013_twitter_com_kawaii_imai_status_2130656263503782306.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23311,10 +23523,10 @@
           "https://pbs.twimg.com/profile_images/2117162296829165568/Z1dGZzNX_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:56"
     },
     "20261209133038_twitter_com_kawaii_imai_status_2130656367392465273.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23323,10 +23535,10 @@
           "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261209133050_twitter_com_kawaii_imai_status_2130656418764406995.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23335,7 +23547,7 @@
           "https://pbs.twimg.com/profile_images/2126552466619797504/QKZtnGNQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261209133332_twitter_com_kawaii_imai_status_2130657098094829873.json": {
       "status": "done",
@@ -23349,7 +23561,7 @@
       "last_updated": "2026-12-29T21:23:11"
     },
     "20261210085313_twitter_com_kawaii_imai_status_2130948939998482472.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZHVl1TakAA1FId.jpg"
@@ -23360,10 +23572,10 @@
           "https://pbs.twimg.com/profile_images/2096171565784432640/MUihhXhm_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261210085418_twitter_com_kawaii_imai_status_2130949215937561041.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23372,10 +23584,10 @@
           "https://pbs.twimg.com/profile_images/2116758135302246402/5qVS7EjZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:58"
     },
     "20261210085552_twitter_com_kawaii_imai_status_2130949609275134327.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23384,7 +23596,7 @@
           "https://pbs.twimg.com/profile_images/2129795355495763968/kZJbV1wF_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210085647_twitter_com_kawaii_imai_status_2130949838007411092.json": {
       "status": "done",
@@ -23409,7 +23621,7 @@
       "last_updated": "2026-12-29T21:23:11"
     },
     "20261210091443_twitter_com_kawaii_imai_status_2130954353024647378.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23418,10 +23630,10 @@
           "https://pbs.twimg.com/profile_images/2059478017093894144/F7g9Bo3Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210091450_twitter_com_kawaii_imai_status_2130954381441093835.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23430,10 +23642,10 @@
           "https://pbs.twimg.com/profile_images/2059478017093894144/F7g9Bo3Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210091507_twitter_com_kawaii_imai_status_2130954452719059088.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23442,10 +23654,10 @@
           "https://pbs.twimg.com/profile_images/2130947958640365569/dtBr2cTp_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210091528_twitter_com_kawaii_imai_status_2130954539864109526.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23454,10 +23666,10 @@
           "https://pbs.twimg.com/profile_images/2130947958640365569/dtBr2cTp_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210111539_twitter_com_kawaii_imai_status_2130984787645276496.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23466,10 +23678,10 @@
           "https://pbs.twimg.com/profile_images/2120241962494390272/TKDoD1uE_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210111545_twitter_com_kawaii_imai_status_2130984813410869436.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23478,10 +23690,10 @@
           "https://pbs.twimg.com/profile_images/2120241962494390272/TKDoD1uE_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210111640_twitter_com_kawaii_imai_status_2130985041794928641.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23490,7 +23702,7 @@
           "https://pbs.twimg.com/profile_images/2128837108047765504/zIJvFMfc_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210111841_twitter_com_kawaii_imai_status_2130985547657277539.json": {
       "status": "done",
@@ -23504,7 +23716,7 @@
       "last_updated": "2026-12-29T21:23:11"
     },
     "20261210112018_twitter_com_kawaii_imai_status_2130985958413910214.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZIo9acaAAA_hRF.jpg"
@@ -23515,10 +23727,10 @@
           "https://pbs.twimg.com/profile_images/2123737069327626240/1BBtpufd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210112031_twitter_com_kawaii_imai_status_2130986010515492915.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZJEaWqakAA0o4Q.jpg",
@@ -23531,10 +23743,10 @@
           "https://pbs.twimg.com/profile_images/2123737069327626240/1BBtpufd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210112230_twitter_com_kawaii_imai_status_2130986511684550832.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23543,10 +23755,10 @@
           "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261210132552_twitter_com_kawaii_imai_status_2131017557520105529.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23555,10 +23767,10 @@
           "https://pbs.twimg.com/profile_images/2120900784674246656/dOTHHb_i_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210132556_twitter_com_kawaii_imai_status_2131017571424194699.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23567,10 +23779,10 @@
           "https://pbs.twimg.com/profile_images/2120900784674246656/dOTHHb_i_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210132703_twitter_com_kawaii_imai_status_2131017852421542361.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZLDYDpbAAAUiec.jpg",
@@ -23583,10 +23795,10 @@
           "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210132725_twitter_com_kawaii_imai_status_2131017947179254178.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZLDYDpbAAAUiec.jpg",
@@ -23599,10 +23811,10 @@
           "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210150713_twitter_com_kawaii_imai_status_2131043062977819113.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23611,10 +23823,10 @@
           "https://pbs.twimg.com/profile_images/2020285307879579648/Gp5ruIBl_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210150811_twitter_com_kawaii_imai_status_2131043305450512633.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZLqHO6XcAAyk2r.jpg"
@@ -23625,10 +23837,10 @@
           "https://pbs.twimg.com/profile_images/2079631240072998912/85et1SjZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261210150815_twitter_com_kawaii_imai_status_2131043323901264018.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZLqHO6XcAAyk2r.jpg"
@@ -23639,10 +23851,10 @@
           "https://pbs.twimg.com/profile_images/2079631240072998912/85et1SjZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211025549_twitter_com_kawaii_imai_status_2131221385649521136.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZJ5t6ZawAAsNYT.jpg"
@@ -23653,10 +23865,10 @@
           "https://pbs.twimg.com/profile_images/1835302827029377024/qQE3jNcz_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211025755_twitter_com_kawaii_imai_status_2131221916627456387.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZNMM5GaMAAWZX2.jpg",
@@ -23668,10 +23880,10 @@
           "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211025802_twitter_com_kawaii_imai_status_2131221942967607345.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZNMM5GaMAAWZX2.jpg",
@@ -23683,10 +23895,10 @@
           "https://pbs.twimg.com/profile_images/2130949160673464320/z5-58WD6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211025945_twitter_com_kawaii_imai_status_2131222375182266547.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23695,10 +23907,10 @@
           "https://pbs.twimg.com/profile_images/2129144687839903744/pR0hf1eA_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211025951_twitter_com_kawaii_imai_status_2131222400469807572.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23707,10 +23919,10 @@
           "https://pbs.twimg.com/profile_images/2129144687839903744/pR0hf1eA_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211092222_twitter_com_kawaii_imai_status_2131318667501842807.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23719,10 +23931,10 @@
           "https://pbs.twimg.com/profile_images/2130877312774332417/VZOGEAUx_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211092231_twitter_com_kawaii_imai_status_2131318704776655059.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23731,10 +23943,10 @@
           "https://pbs.twimg.com/profile_images/2130877312774332417/VZOGEAUx_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211092308_twitter_com_kawaii_imai_status_2131318858443293096.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZO4bKCakAAWFlF.jpg"
@@ -23745,10 +23957,10 @@
           "https://pbs.twimg.com/profile_images/2122146352029425664/cyPH0qG6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261211092400_twitter_com_kawaii_imai_status_2131319078149312939.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23757,7 +23969,7 @@
           "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:57"
     },
     "20261211092944_twitter_com_kawaii_imai_status_2131320518813053226.json": {
       "status": "done",
@@ -23804,7 +24016,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261211145157_twitter_com_kawaii_imai_status_2131401608680616265.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23813,10 +24025,10 @@
           "https://pbs.twimg.com/profile_images/2131165780083609600/jbqAHzLh_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261211145246_twitter_com_kawaii_imai_status_2131401814822248890.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23825,10 +24037,10 @@
           "https://pbs.twimg.com/profile_images/2130706749514788865/42JyZ38Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261211145250_twitter_com_kawaii_imai_status_2131401829066199380.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23837,7 +24049,7 @@
           "https://pbs.twimg.com/profile_images/2130706749514788865/42JyZ38Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:33:01"
     },
     "20261212072526_twitter_com_kawaii_imai_status_2131651625731453364.json": {
       "status": "done",
@@ -23851,7 +24063,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261212072552_twitter_com_kawaii_imai_status_2131651736138117237.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZTqgpwaQAABJHI.jpg",
@@ -23863,10 +24075,10 @@
           "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261212072646_twitter_com_kawaii_imai_status_2131651963083473125.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23875,7 +24087,7 @@
           "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261212073115_twitter_com_kawaii_imai_status_2131653092001349904.json": {
       "status": "done",
@@ -23889,7 +24101,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261212091608_twitter_com_kawaii_imai_status_2131679486383099917.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23898,7 +24110,7 @@
           "https://pbs.twimg.com/profile_images/2128462474924142592/GofDfvXy_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213091439_twitter_com_kawaii_imai_status_2132041499806425296.json": {
       "status": "done",
@@ -23925,7 +24137,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261213092631_twitter_com_kawaii_imai_status_2132044484846535076.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZYkE5EaEAA4NRv.jpg"
@@ -23936,10 +24148,10 @@
           "https://pbs.twimg.com/profile_images/2132000326131814400/NQQGbCcl_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213092804_twitter_com_kawaii_imai_status_2132044876758073417.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23949,10 +24161,10 @@
           "https://pbs.twimg.com/profile_images/2131719187769053184/IaSHWkhw_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213092814_twitter_com_kawaii_imai_status_2132044918185201676.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23962,10 +24174,10 @@
           "https://pbs.twimg.com/profile_images/2131719187769053184/IaSHWkhw_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213093349_twitter_com_kawaii_imai_status_2132046321200882083.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23974,10 +24186,10 @@
           "https://pbs.twimg.com/profile_images/2124355632010850304/oEW7Ns2D_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213111700_twitter_com_kawaii_imai_status_2132072289034498351.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -23986,7 +24198,7 @@
           "https://pbs.twimg.com/profile_images/1903614475594588160/boAd6fb0_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261213122627_twitter_com_kawaii_imai_status_2132089768188239979.json": {
       "status": "done",
@@ -24003,7 +24215,7 @@
       "last_updated": "2026-12-29T21:23:13"
     },
     "20261213122736_twitter_com_kawaii_imai_status_2132090055179309146.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -24012,7 +24224,7 @@
           "https://pbs.twimg.com/profile_images/2131322913659990016/f3sh7_6J_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261214044032_twitter_com_kawaii_imai_status_2132334904096776266.json": {
       "status": "done",
@@ -24038,7 +24250,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261214084258_twitter_com_kawaii_imai_status_2132395912463081567.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -24047,10 +24259,10 @@
           "https://pbs.twimg.com/profile_images/2113706874855981056/unihu5-A_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261214084303_twitter_com_kawaii_imai_status_2132395934223065099.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -24059,7 +24271,7 @@
           "https://pbs.twimg.com/profile_images/2113706874855981056/unihu5-A_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261214145930_twitter_com_kawaii_imai_status_2132490669671514139.json": {
       "status": "done",
@@ -24073,7 +24285,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261214150247_twitter_com_kawaii_imai_status_2132491499753615457.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -24082,7 +24294,7 @@
           "https://pbs.twimg.com/profile_images/2122296185654251520/WKt_DeiG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261215035544_twitter_com_kawaii_imai_status_2132686018294034632.json": {
       "status": "done",
@@ -24143,7 +24355,7 @@
       "last_updated": "2026-12-29T21:23:13"
     },
     "20261215083542_twitter_com_kawaii_imai_status_2132756470911664430.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -24152,7 +24364,7 @@
           "https://pbs.twimg.com/profile_images/2131322913659990016/f3sh7_6J_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261215083814_twitter_com_kawaii_imai_status_2132757111352463504.json": {
       "status": "done",
@@ -24166,7 +24378,7 @@
       "last_updated": "2026-12-29T21:23:12"
     },
     "20261215105545_twitter_com_kawaii_imai_status_2132791718089224435.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HRO1N_sbMAEeGt2.jpg"
@@ -24177,10 +24389,10 @@
           "https://pbs.twimg.com/profile_images/2091484430825299968/FCon6xRa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     },
     "20261215105950_twitter_com_kawaii_imai_status_2132792743579828396.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZjExkma0AAAdtY.jpg",
@@ -24192,7 +24404,7 @@
           "https://pbs.twimg.com/profile_images/2123429159359975424/c1SZsP2J_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-29T21:32:22"
+      "last_updated": "2026-12-29T21:32:59"
     }
   }
 }
